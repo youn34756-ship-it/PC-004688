@@ -1,0 +1,71 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Python 3.10.12
+5.5.0
+da1f215f74068b4cc551df232dfafd86e123df42d3593df861d6c49b265153a3  Current.lean
+4f1fc79eeba97d2b7daa273b3ddfbddc16b74cd1bfd95fda41b3aaa35ae9a72d  Nesting.lean
+8399ba620f5b581f401bbf71d568ef45cf82a520827fecf453c20139fc421b29  compare.py
+250f09ddf485f347d1a767a41632c30e8bbcb013966dc70d8b902e0df4d9a812  model.py
+88eb36e85dbb4aa11f242782b87971a041b8e5af28816da361801b0cd04d4bc8  reflections.py
+cbf21b68405ddd73bb73a93bab0f7bdf0b9f2072b67f5f16800ed159a9d5d5be  small.py
+7600ef15190cec61cdba1c18fbf2a5b8ed4f49d511f426e4185305949ea6e512  wall.py
+9294b43c88cb74ed00edcccb459c232cf75627a8ae6c002297c1b8233f9a1ad6  Proof.md
+'Kite.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.parityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.nextBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.advance' depends on axioms: [propext, Quot.sound]
+'Kite.skipped' depends on axioms: [propext, Quot.sound]
+'Kite.telescope' depends on axioms: [propext, Quot.sound]
+'Kite.localStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.exitRanges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.mirrorSum' depends on axioms: [propext, Quot.sound]
+'Kite.widthSum' depends on axioms: [propext, Quot.sound]
+'Kite.heightSum' depends on axioms: [propext, Quot.sound]
+'Kite.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.door' depends on axioms: [propext, Quot.sound]
+'Kite.doorAlt' depends on axioms: [propext, Quot.sound]
+'Kite.transfer' depends on axioms: [propext, Quot.sound]
+1 0 right -1 unsat
+1 0 right -2 unsat
+1 0 right -3 unsat
+1 0 left 0 unsat
+1 0 left 1 unsat
+1 0 left 2 unsat
+1 0 width 1 unsat
+1 0 width 2 unsat
+1 0 height 1 unsat
+1 0 height 2 unsat
+-1 0 right -1 unsat
+-1 0 right -2 unsat
+-1 0 right -3 unsat
+-1 0 left 0 unsat
+-1 0 left 1 unsat
+-1 0 left 2 unsat
+-1 0 width 1 unsat
+-1 0 width 2 unsat
+-1 0 height 1 unsat
+-1 0 height 2 unsat
+0 1 right -1 unsat
+0 1 right -2 unsat
+0 1 right -3 unsat
+0 1 left 0 unsat
+0 1 left 1 unsat
+0 1 left 2 unsat
+0 1 width 1 unsat
+0 1 width 2 unsat
+0 1 height 1 unsat
+0 1 height 2 unsat
+0 -1 right -1 unsat
+0 -1 right -2 unsat
+0 -1 right -3 unsat
+0 -1 left 0 unsat
+0 -1 left 1 unsat
+0 -1 left 2 unsat
+0 -1 width 1 unsat
+0 -1 width 2 unsat
+0 -1 height 1 unsat
+0 -1 height 2 unsat
+1 (0, 1, 2) unsat
+-1 (0, 1, 2) unsat
+Small branch: 78 parents, 546 representatives, 103096 squares
+Reflection regression: 51 orbits, 41531 squares, 166124 sectors

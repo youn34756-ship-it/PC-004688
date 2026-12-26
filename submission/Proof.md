@@ -1,0 +1,162 @@
+# A height comparison for adjacent even kites
+
+**PC-4688. Proposed computer-assisted proof.** Let $U=a/b$ and $V=p/q$ be reduced, strictly between zero and one, with $ab,pq$ even, $b<q$ and $s=bp-aq=\pm1$. Write $P_A$ for the closed region in the question, with the original common lattice coordinates and the specified nearest lift. Then
+$$P_U\subsetneq P_V.$$
+
+The question appears in [Schwartz, *Outer Billiards on Kites*, p. 14, Fig. 1.5](https://www.math.brown.edu/reschwar/Papers/kite.pdf) and [the Luminy notes, Fig. 4.4](https://www.math.brown.edu/reschwar/MathNotes/luminy.pdf). All chapter and theorem references below are to the linked book. We use the full arithmetic graph. Its other components can cross the old boundary as the parameter changes, so comparing just the local edge directions would require care. The invariant compared here is the signed height of the full graph on each side of every diagonal. The two finite implications in Sections 4 and 5 are proved by the accompanying integer programs.
+
+## 1. Current and sectors
+
+Temporarily take $A=a/b$. Use the oriented graph of (2.9)–(2.10). The offset $1/b$ in the physical first coordinate is equivalent to $0^+$ by the convention there. Lift increments have coordinates in $\{-1,0,1\}$. The embedding theorem (2.4) and Lemma 2.5 give disjoint embedded polygons, with isolated vertices and any retraced edges irrelevant to the oriented current. Reversing the tangency convention reverses the arrows and leaves the regions unchanged. We use the arrows with $(-1,1)\to(0,0)\to(1,1)$.
+
+Assign height zero below the baseline, increasing by one from right to left across an arrow. This is well defined since finite closed test curves have zero total flux by conservation at the lattice vertices. Only finitely many edges meet any compact set. The fundamental polygon has height 0 immediately outside and 1 immediately inside. Indeed the exterior at the origin connects downwards to the empty half-plane, and each of its two narrow collars is connected and meets no other graph component by local finiteness and disjointness.
+
+Split each unit square by both diagonals. Denote the four open triangles by L, B, T, R according to their incident side. Use side adjacency, including across a square side. The connected inner collar of the polygon can be traversed through positive triangles from the L triangle of the square at $(0,0)$, perturbing the path off vertices of this subdivision. This assertion includes arbitrarily small neighborhoods on the inside at polygon vertices. It suffices to show that every such triangle is positive also for $V$. In fact an exterior collar of the second polygon has height zero for $V$, and thus cannot enter the first inner collar. More explicitly, take the first collar open with constant height 1. Its open intersection with the second exterior collar would contain an open triangle fragment. The second boundary cannot meet that first collar either, since it is approached by its exterior collar. The first inner collar therefore lies inside the second polygon, as it does near the common origin. Taking limits and using that the exterior of a Jordan polygon is connected to infinity gives the asserted inclusion.
+
+## 2. Summing returns
+
+Use the following integer functions on all of $\mathbb Z$.
+$$\lambda=1+A,\qquad N(i)=\lfloor\lambda i\rfloor,\qquad e(i)=(-1)^{N(i)},\qquad S(i)-S(i-1)=e(i),\quad S(0)=0.$$
+Write $I(t)=\max\{i:N(i)\le t\}$. Successive increments of $N$ are 1 or 2.
+
+At column $m$ put $c=\{Am\}+0^+$. For a vertex $(m,l)$ above the baseline put $Z=\lfloor Am\rfloor+l\ge0$. The two arrows viewed outward from the vertex (forward and inverse) are obtained from the two physical signs. Reflection conjugates return to inverse. By (6.1), (6.5) and §6.6 index the tests by $j=2Z+d$, $d=0,1$, physical second coordinate $(2d-1)(-1)^Z$. A rightward step contributes $(-1)^{N(m)+j}$ to upward height change on the line just right of column $m$, positive for the forward arrow. Define
+$$h=\lfloor(c+j)/\lambda\rfloor,\quad y=c+j-\lambda h,\quad
+x=(y+2Ah-1)\bmod\lambda,\quad u=x+y-c-A.$$
+
+Here are the rightward tests used from the Master Picture Theorem. They can also be read from the 14 vertex lists of §6.7 by taking the indicated hulls, with the reflection (6.16) for $d=0$. Number the lists from 1. Strict inequalities suffice because of the positive infinitesimal.
+
+| $d$ | lists | step | condition |
+|---|---|---|---|
+|1|1|$(1,1)$|$x<1,\ y<A,\ -1<u<0$|
+|1|11,12|$(1,0)$|$x>1$ and either $y<1,\ u>1$ or $u<0$|
+|0|2|$(1,-1)$|$x>1,\ y<1,\ c+A>1,\ 0<u<1$|
+|0|3|$(1,1)$|$x<1,\ y<A,\ c+A<1,\ u>0$|
+|0|8|$(1,0)$|$x>1,\ c+A<1,\ u<1$|
+|0|9|$(1,0)$|$u<-1$|
+|0|10|$(1,0)$|$x<1,\ y<A,\ c+A>1,\ u>0$|
+
+Thus a rightward test succeeds precisely when $y<1$, at least one of $y<A,x>1$ holds, and $\lfloor u\rfloor\equiv j\bmod 2$. In particular for each $h\ge0$ only the first integer $j$ in its block can contribute. This first integer and its associated indices are
+$$r=m-h,\qquad j=N(m)-N(r),\quad z=I(N(r)+2h),\quad w=z-h.$$
+Indeed $y=\{\lambda r\}+0^+$ and $x=\lambda(z+1)-N(r)-1-2h+0^+$. Substituting gives
+$$
+\begin{aligned}
+A_*&=[N(r)-N(r-1)=2]=[y<A],\\
+B_*&=[N(z+1)-N(r)-2h=2]=[x>1],\\
+C_*&=[N(m+1)-N(m)=2]=[c+A>1],\\
+f&=\lfloor u\rfloor=N(w)-2N(r)-2h+N(m).
+\end{aligned}
+$$
+The parity test is $N(w)\equiv N(r)\bmod 2$ and the signed contribution if successful is $e(r)$.
+
+**Telescoping.** As $h$ goes to $h+1$, the argument of $I$ defining $z$ increases by $2-(N(r)-N(r-1))$. Thus $z$ stays fixed exactly when $A_*$ or $B_*$ holds. In that case the change of
+$$\Phi=S(m)+S(z)-S(r)-S(w)$$
+is $e(r)+e(w)$, twice the contribution. Otherwise $z$ increases by one, $w$ stays fixed and $e(z+1)=-e(r)$, so the change is zero. Initially $\Phi=0$. This proves the sum formula for any number of completed tests, counting blocks by their first index.
+
+## 3. Reading a square
+
+For the square with lower left corner $(m,n)$ use $Z=\lfloor Am\rfloor+n$. For $Z<-1$ all heights vanish, since every corner is below the baseline. For $Z\ge-1$ compute three events, $k=0,1,2$, by
+$$t_k=2m-2n-N(m)-k,\qquad r_k=I(t_k),\quad h_k=m-r_k,\quad
+z_k=I(N(r_k)+2h_k),\quad w_k=z_k-h_k.$$
+Unsubscripted indices now mean event 2. On L we have passed the tests through $j=2Z+1$ on a vertical cut infinitesimally right of $m$. Event 2 locates the first block starting at or after $2Z+2$, since $t_k=N(m)-(2Z+k)$. Hence twice the L height is $\Phi$.
+
+Let $d_k$ be zero unless $N(r_k)=t_k$ and the respective condition below holds, using that event's indices. In the indicated case let $d_k=e(r_k)$.
+$$
+\begin{array}{c|l}
+0&\neg B_*,\ A_*,\ f\ge0,\ \neg C_*\\
+1&\neg B_*,\ A_*,\ f=-1\\
+2&B_*,\ f=0,\ C_*
+\end{array}
+$$
+These are the contributions of the up-diagonal starting at $(m,n)$ for tests 0 and 1, and the down-diagonal from $(m,n+1)$ for test 2. At $Z=-1$ tests 0 and 1 are absent and these formulas still give zero. For $k=1$ an exact hit has $r_k=m+1$ with increment 1. For $k=0$ it has either $r_k=m+1$ with $C_*$ true, or $r_k=m+2$ with last increment 1. The four doubled heights are consequently
+$$ (L,B,T,R)=(\Phi,\ \Phi-2(d_0+d_1),\ \Phi+2d_2,\ \Phi-2(d_0+d_1)+2d_2). $$
+Here and below values denoted by side letters are doubled. These formulas are implemented directly in **small.py** and in relative coordinates in **model.py**.
+
+## 4. Confinement by four inequalities
+
+Let $D$ be the integer in $(0,2b)$ with $(a+b)D\equiv-1\bmod 2b$. It exists and is odd by coprimality and evenness of $ab$. Define
+$$K=z-m=w-r,\qquad T_0=r+z+1=2m-h+K+1.$$
+Call a square admissible if $Z\ge-1$ and
+$$0\le h<2b,\qquad 0\le K<b,\qquad D-2b\le T_0<D.$$
+In general $0\le K\le h$ for $Z\ge-1$, by the increments of $N$. The origin square has $h=1,K=0,T_0=0$.
+
+**Wall lemma.** If two squares share a side, both triangles incident to this side have positive height and the first square is admissible, then the second is admissible.
+
+Here is the finite proof and its reduction to linear arithmetic. A positive neighbor also has $Z'\ge-1$. The following encoding will be used again for comparison. It permits extra configurations. Only coverage of every actual configuration is needed.
+
+* At the four anchors $r,m,z,w$ store residues $x_i=(a+b)i-bN(i)$ in $[0,b)$. Put $P=N(r)\bmod2$, $F=t_2-N(r)$, $E=N(r)+2h-N(z)$, $G=N(m)+N(w)-N(r)-N(z)$. The first three are bits and $bG=x_r+x_z-x_m-x_w$, so $|G|\le1$.
+* Store normalized values of $N$ at those anchors, respectively $P,P+F,P-E,P-E-F+G$. Each differs from the true value by an even integer. Indeed $N(m)+t_2$ is even. The normalized values preserve the combination defining $G$, set the old $h$ to zero in the event tests, and give the old threshold $P+F$. At offset $k$ from anchor $i$ add $k+\lfloor(x_i+ka)/b\rfloor$. The floor after $k$ ranges between $\min(0,k)$ and $\max(0,k)$. This is a finite disjunction of linear inequalities, implemented in Model.n. Anchors are labels even if two actual indices coincide.
+* For a displacement $(d_x,d_y)$, let $M$ be the normalized value at $m+d_x$. For event $k$ the normalized threshold is
+$$2P+2F+2d_x-2d_y-M+2-k.$$
+Write $u,v$ for the offsets of the new $r_k,z_k$ from the original $r,z$. The offset of $w_k$ is $v+u-d_x$ and the change of $h$ is $d_x-u$. The two maxima defining the event are enforced by inequalities at the candidate and its successor. The normalized test for $z_k$ uses the normalized $N(r_k)+2(d_x-u)$ as threshold. In the formula for $f$ the same change $d_x-u$ replaces $h_k$. These substitutions follow by subtraction of the anchor equations. Each prefix change is summed over the finite interval between the two indices. Model.cell returns changes relative to the old L value, with the requested diagonal contributions. A side requiring only one diagonal can omit the other.
+* For the unchanged word $N$, put $c_0=2d_x-2d_y+2-k$. The shift $u$ lies between the minimum and the maximum of $0,c_0-d_x,c_0-2d_x$. This follows because $I$ increases by zero or one per step. The shift of the second threshold is $2d_x-t$ with $t=2u-(N(r+u)-N(r))$ between $0$ and $u$ in either order. Thus $v$ is between $0$ and $2d_x-t$. If $u$ is in $[l,H]$ containing zero, one can use $[\min(0,2d_x-H),\max(0,2d_x-l)]$ for $v$, and $[l+\min(0,2d_x)-d_x,H+\max(0,2d_x)-d_x]$ for $v+u-d_x$. This last bound uses $u-t$ between $0$ and $u$. For event 2 and the four neighbor displacements these imply $|\Delta T_0|\le3$, $\Delta K\le2$, $\Delta h\le2$.
+
+To recover the absolute L value near an exit, use the symmetries
+$$ S(i+2b)=S(i),\qquad S(i+b)=S(b)-S(i),\qquad S(C-1-i)=S(i) $$
+for $C=D$ or $D-2b$. The first two follow from $e(i+b)=-e(i)$. The third follows from $e(C-i)=-e(i)$ by differencing and evaluating at the fixed index $(C-1)/2$. In fact $N(C-i)+N(i)$ is odd and $x_{C-i}+x_i=b-1$. Write $J(i,d)=S(i-d)-S(i)$. Each possible exit uses one of these identities.
+
+| exit | old position | $\Phi$ |
+|---|---|---|
+|upper $T_0$|$T_0=D+d$, $d=-1,-2,-3$|$-J(z,d)-J(m,d)$|
+|lower $T_0$|$T_0=D-2b+d$, $d=0,1,2$|$-J(z,d)-J(m,d)$|
+|width|$K=b-d$, $d=1,2$|$-J(m,d)+J(r,d)$|
+|height|$h=2b-d$, $d=1,2$|$J(r,d)+J(w,d)$|
+
+For example $C-r=z+1-d$ and $C-w=m+1-d$ in the first two rows. The routine refl applies the residue and parity identities to these reflected indices. In the last two rows trans uses equal residues with opposite parity after translation by $b$ or equal parity after $2b$. For each row, offset and direction **wall.py** imposes the exit inequality on the neighbor and strict positivity of both incident values. All 40 quantifier-free linear integer queries are unsatisfiable. This proves the lemma. In particular, every positive triangle reachable as in Section 1 belongs to an admissible square.
+
+## 5. The Farey comparison
+
+**Comparison lemma.** Every positive triangle of an admissible $U$ square has at least as much height for $V$.
+
+Use primes for the word of $V$. By the determinant condition $D\equiv s(q-b)\bmod 2b$, since $p+q-a-b$ is even. Hence when $q<3b$, $q=b+D$ for $s=1$ and $q=3b-D$ for $s=-1$.
+
+First, if $h=0$, then $Z=-1$, $F=E=K=0$ and positivity requires $P=0$ by Section 3. Here $-b\le m<b$, and $m=-b$ is excluded by parity. Thus $N'(m)=N(m)$ by the Farey property below. If $h>0$ then $Z\ge0$. Throughout the box $|m|<2b$, hence $|N'(m)-N(m)|\le1$ since $q\ge3$. Consequently $Z'\ge-1$ in all required applications.
+
+### The changed indices
+
+A floor changes only where an integer lies between the two products with the index, including the larger endpoint and excluding the smaller. For $J=|i|>0$, each such integer in absolute value determines a fraction between $(a+b)/b$ and $(p+q)/q$. The column vectors $(b,a+b),(q,p+q)$ form an integral basis. The vector with first coordinate $J$ and second coordinate the integer in absolute value has nonnegative integral coordinates in this basis by the slope inequalities. Thus for $si<0$ we have $J=ub+vq$ with $u\ge1,v\ge0$ (the $U$ endpoint is included), and for $si>0$ we have $u\ge0,v\ge1$. Conversely each such combination gives a change with the stated endpoint convention.
+
+Assume $b\ge20$. We need only indices in $[r-6,z+6]$. From the box,
+$$2r\ge D-5b+1,\qquad 2z\le D+3b-4.$$
+Thus $|i|<3b$ and on the side $si>0$ also $|i|<\min(2q,q+b)$ by the formula for $q$ above. The complete list of possible changes is therefore as follows, keeping just the entries in the interval. Residues and signs are obtained by substituting $bp-aq=s$ and using both odd sums.
+
+| index $i$ | $N'(i)-N(i)$ | $(e'(i)-e(i))/2$ | $x_i$ |
+|---|---|---|---|
+|$-sb$|$-1$|$+1$|0|
+|$-2sb$|$-1$|$-1$|0|
+|$-s(b+q)$|$-1$|$-1$|1|
+|$sq$|$+1$|$-1$|$b-1$|
+
+In particular a prefix change at an anchor is the sum of the signed jumps of $e$ up to that anchor, up to a constant common to all four prefixes. The constant cancels. This computes the change of $\Phi$ with fixed anchors.
+
+### Finite check for arbitrary large denominators
+
+**compare.py** applies the preceding table in Model.cell at the same square. For the new word the offset $u$ is between $-2$ and $4-k$. Indeed the threshold shifts by $2-k$ and a correction of at most one for $N'(m)$, and the word itself changes by at most one. For the second inverse, change the argument by $-t$ as above with $d_x=0$, then allow one unit for the word at $r+u$ and one for the inverse word. Thus for $l=-2,H=4-k$ we may take $-H-2\le v\le-l+2$ and $l-2\le v+u\le H+2$. This is a bound on the sum using $u-t$ as before. These inverse bounds can be applied by testing the endpoints of the proposed interval against the old threshold, so only the local change table is needed. Even including the predecessor and successor tests, the used offsets lie in $[-6,6]$. The additional increment inequalities on the new word express its increments of 1 or 2.
+
+For each determinant sign the program asks for any strict decrease of any of the four sector values, adding the fixed-anchor prefix correction to the new relative values. Both queries are unsatisfiable. This stronger test even allows nonpositive sectors in squares with $h>0$.
+
+### Small denominators
+
+For $2\le b<20$, **small.py** evaluates Section 3 directly. It loops over $-2b\le m\le2b$ and $-1\le Z<2b$, sufficient since $2Z+2\le N(m)-N(r)\le2h$. For either sign the solutions in $q$ have a unique admissible residue modulo $2b$ by the condition on $D$ (equivalently integrate $p=(aq+s)/b$ and require opposite parity). For $q\ge6b$ the resulting word on the whole required interval is independent of $q$ for fixed sign. Indeed $|i|< 5b/2+6<6b$ there, so only multiples of $b$ can contribute changes and their changes are fixed. Equivalently the same inverse bounds follow from the uniform one-unit perturbation on that interval. One representative at or above $6b$ suffices. The check covers 78 parents, 546 child representatives and 103096 square comparisons without a violation. This completes the comparison lemma and hence proves inclusion.
+
+## 6. Why equality is impossible
+
+The fundamental polygon for $U$ passes through
+$$ (a,j),\qquad j=\left\lfloor a+\frac{b^2-a^2}{2b}\right\rfloor . $$
+Here we use the Hexagrid Theorem (3.1), as in the even-case argument of Lemma 3.5. For clarity, the wall through the origin has direction $W$ from (3.2). In the strip $0\le Ux+y<a+b$ its noninitial door is the tip $(1+U)W=(a,a+(b^2-a^2)/(2b))$ from (3.1), on the sides of the arithmetic kite. Its second coordinate is neither integral nor half-integral since $b\nmid a^2$. This is the door of the wall above zero, with the origin crossing at its bottom corner. The polygon crosses at the origin, must recross this line and cannot cross the floor above it. By the door rule the recrossing contains the displayed vertex. This argument also works at $a=1$ since no estimate of the physical excursion is needed.
+
+Compare the L sector of the square based at this vertex. Put $B_0=\lfloor a^2/b\rfloor$ and write $2j=2a+b-B_0-\ell$ where $\ell=1$ or $2$ by nonintegrality. The integer $N(a)=a+B_0$ is even for $\ell=1$ and odd for $\ell=2$. Both words have this value at $a$ since $a<b$. Thus $t_2=-(a+b)+\ell-2$. Writing $c_0=a+b$, the indices from Section 3 are
+
+| word | condition | $(r,w,z)$ |
+|---|---|---|
+|$U$|$\ell=1$|$(-b-1,-a-1,b)$|
+|$U$|$\ell=2$|$(-b,-a,b)$|
+|$V$|$s=-1$|same indices as $U$|
+|$V$|$s=1$|$(-b,-a-1,b-1)$|
+
+Indeed $N'(\pm b)$ are the floors of $\pm(c_0+s/q)$. For the negative sign $N'(-b-1)=-c_0-2$ since $p>1$ (otherwise $q=b+1$, $a=1$ and both denominators would have to be even), and $N'(b+1)\ge c_0+1$. For the positive sign $N'(-b)=-c_0-1$ and $N'(-b+1)\ge-c_0$. In both positive-sign cases the threshold for $z$ is $c_0-1$. These give the table by the two inverse tests.
+
+For $0<i<b$, $e(-i)=-e(i)$ and both signs agree with the primed word. Hence $S(a)-S(-a-1)=1$ and $S(a)-S(-a)=1+e(a)$ for either word. Also $S(b-1)-S(-b)=1$ for either word. For $U$ both endpoint signs at $\pm b$ equal $-1$. For $V$ the sign at $sb$ equals $+1$ and the opposite sign equals $-1$. Substitution gives $\Phi_U=0$, $\Phi_V=2$ in every row. If the polygons were identical, the two collar heights at the common vertex would agree in each sector arbitrarily close to it. This contradicts the L values. Thus the inclusion is proper.
+
+## Verification boundary
+
+The finite implications use Z3 on integer arithmetic with no timeout or approximate inequalities. Run the three Python checks in the README. Failure to obtain an unsatisfiable result aborts the corresponding program. The proof uses the solver as a trusted decision procedure. The Lean files independently prove the right-test simplification, parity and telescoping identities, index bounds, wall algebra, selected endpoint identities and propagation along positive paths. They do not formalize the cited billiard theorems, plane topology, the whole derivation or solver certificates. This is an expert-review submission.

@@ -1,0 +1,7 @@
+name = "pc4688"
+defaultTargets = ["Nesting"]
+
+[[lean_lib]]
+name = "Nesting"
+srcDir = "submission"
+roots = ["Current", "Nesting"]
