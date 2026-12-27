@@ -52,6 +52,8 @@ lean -j4 -o ComparisonInput.olean ComparisonInput.lean
 lean -j4 -o ExitCases.olean ExitCases.lean
 lean -j4 -o Origin.olean Origin.lean
 lean -j4 -o Conservation.olean Conservation.lean
+lean -j4 -o Representative.olean Representative.lean
+lean -j4 -o SmallGrid.olean SmallGrid.lean
 lean -j4 -o Audit.olean Audit.lean
 'Kite.frame_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.anchor_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -237,6 +239,8 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.offsets_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cell_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.coordinates_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.reduce_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.finite_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.rem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.initial_y' depends on axioms: [propext, Quot.sound]
 'Kite.initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -274,6 +278,8 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.short_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.decode_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.generated_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.comparison_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.representative_check' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.encode_entry' depends on axioms: [propext, Quot.sound]
 'Kite.decode_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.entry_nonneg' depends on axioms: [propext, Quot.sound]

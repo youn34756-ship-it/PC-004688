@@ -1,4 +1,4 @@
-import Conservation
+import SmallGrid
 #print axioms Kite.frame_coherent
 #print axioms Kite.anchor_normal
 #print axioms Kite.normal_floor
@@ -183,6 +183,8 @@ import Conservation
 #print axioms Kite.offsets_correct
 #print axioms Kite.cell_formula
 #print axioms Kite.coordinates_formula
+#print axioms Kite.reduce_denominator
+#print axioms Kite.finite_representative
 #print axioms Kite.rem_range
 #print axioms Kite.initial_y
 #print axioms Kite.initial_iff
@@ -220,6 +222,8 @@ import Conservation
 #print axioms Kite.short_move
 #print axioms Kite.decode_move
 #print axioms Kite.generated_step
+#print axioms Kite.comparison_valid
+#print axioms Kite.representative_check
 #print axioms Kite.encode_entry
 #print axioms Kite.decode_entry
 #print axioms Kite.entry_nonneg

@@ -41,6 +41,7 @@ c4c21582b280052f9d80a6d0d1d95df020a119d2f6c95c2fbb652fcd43ea618f  PositiveBox.le
 1ae7a99db23f8b82e2e4d8c1e598eb91dfcb475d568b5188663e1cce937d51b9  Prefixes.lean
 dcea8571876bb6e91a03aec03baa4485a754044ca02eb2debd29a7db4621d471  RayCut.lean
 4d7bfb18d9e1915f648e77deed7da896fc771293fbb6dba3d8fa22905f35b0d9  RelativeCell.lean
+8fdfd59b86ad870093c0ccc1caa213877252444de1b273eb9bbfddc874ad2414  Representative.lean
 3122b86dae9f0df85b7e1c4a0a69c2354d2b30fd80ff7dcd9f9781b077924bb1  Residues.lean
 d1ba28f754fce8f511b8ae7258a8f49da9ae0c94e4ec942757b75512502db2d6  ReturnSum.lean
 461292828123585df0bd6e69cec8d87e8656238a01e49e09493ad36d35c2ff1b  Reversal.lean
@@ -48,6 +49,7 @@ bbb6a63bbb4a8099f62ca4601030756eaf19362e375115998b05b7b90ae07c4d  RightArrows.le
 2fce2cf2df2d399cb020732c14c4bb7d623a4cb16f702b408b6b069edd3e0abc  SecondStrip.lean
 f88be82115a798c01c17261285e4b7acf6ee3fb51f39e6ac9e8fbf572a8edf02  SectorValues.lean
 3f93af69393b7730404e02e3345b775365a25818e5624f05582da5db870992da  ShortStep.lean
+9b9f8219cf740a517a3af46321fe6e2eb3a61ca3c1b1649471044f235c8bf7dc  SmallGrid.lean
 d3fac52698cf59a3971f4ce492e4b952ad7a68d38f4211e5ef837f465e540f51  StripCoordinates.lean
 61e161e413a7d358958ec19e29194de24d2b5617400024c84f604a372c118c49  StripMoves.lean
 7d9712a306f22fcc6f6c7d43718f627366d8962c345627099bedb351146e4191  TailReduction.lean
@@ -60,7 +62,7 @@ b28b331349b3a4ce61f1273348abf5921387b05c3c373bdf9003decc0e5a8d12  Tangency.lean
 88eb36e85dbb4aa11f242782b87971a041b8e5af28816da361801b0cd04d4bc8  reflections.py
 cbf21b68405ddd73bb73a93bab0f7bdf0b9f2072b67f5f16800ed159a9d5d5be  small.py
 7600ef15190cec61cdba1c18fbf2a5b8ed4f49d511f426e4185305949ea6e512  wall.py
-c7bcf2d0c903163068e890ca98ffec2209d394aca5538c43aa06258ab0146e82  Proof.md
+81c545c1c763fbfc9c5ec83efcee27366a4d7d62ca1432ab382556a18a01970a  Proof.md
 'Kite.frame_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.anchor_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.normal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -245,6 +247,8 @@ c7bcf2d0c903163068e890ca98ffec2209d394aca5538c43aa06258ab0146e82  Proof.md
 'Kite.offsets_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cell_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.coordinates_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.reduce_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.finite_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.rem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.initial_y' depends on axioms: [propext, Quot.sound]
 'Kite.initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -282,6 +286,8 @@ c7bcf2d0c903163068e890ca98ffec2209d394aca5538c43aa06258ab0146e82  Proof.md
 'Kite.short_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.decode_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.generated_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.comparison_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.representative_check' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.encode_entry' depends on axioms: [propext, Quot.sound]
 'Kite.decode_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.entry_nonneg' depends on axioms: [propext, Quot.sound]
