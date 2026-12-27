@@ -23,7 +23,7 @@ At column $m$ put $c=\{Am\}+0^+$. For a vertex $(m,l)$ above the baseline put $Z
 $$h=\lfloor(c+j)/\lambda\rfloor,\quad y=c+j-\lambda h,\quad
 x=(y+2Ah-1)\bmod\lambda,\quad u=x+y-c-A.$$
 
-Here are the rightward tests used from the Master Picture Theorem. They can also be read from the 14 vertex lists of §6.7 by taking the indicated hulls, with the reflection (6.16) for $d=0$. Number the lists from 1. Strict inequalities suffice because of the positive infinitesimal.
+Here are the rightward tests in the Master Picture notation. The appendix derives them directly from the two-step first return, including the nearest lift. They can also be read from the 14 vertex lists of §6.7 by taking the indicated hulls, with the reflection (6.16) for $d=0$. Number the lists from 1. Strict inequalities suffice because of the positive infinitesimal.
 
 | $d$ | lists | step | condition |
 |---|---|---|---|
@@ -153,16 +153,71 @@ Compare the L sector of the square based at this vertex. Put $B_0=\lfloor a^2/b\
 |$V$|$s=-1$|same indices as $U$|
 |$V$|$s=1$|$(-b,-a-1,b-1)$|
 
-Indeed $N'(\pm b)$ are the floors of $\pm(c_0+s/q)$. For the negative sign $N'(-b-1)=-c_0-2$ since $p>1$ (otherwise $q=b+1$, $a=1$ and both denominators would have to be even), and $N'(b+1)\ge c_0+1$. For the positive sign $N'(-b)=-c_0-1$ and $N'(-b+1)\ge-c_0$. In both positive-sign cases the threshold for $z$ is $c_0-1$. These give the table by the two inverse tests.
+Indeed $N'(\pm b)$ are the floors of $\pm(c_0+s/q)$. For the negative sign $N'(-b-1)=-c_0-2$ since $p>1$ (otherwise $q=b+1$, $a=1$ and both denominators would have to be even), and $N'(b+1)\ge c_0+1$. For the positive sign $N'(-b)=-c_0-1$ and $N'(-b+1)=-c_0+1$. In both positive-sign cases the threshold for $z$ is $c_0-1$. These give the table by the two inverse tests.
 
-For $0<i<b$, $e(-i)=-e(i)$ and both signs agree with the primed word. Hence $S(a)-S(-a-1)=1$ and $S(a)-S(-a)=1+e(a)$ for either word. Also $S(b-1)-S(-b)=1$ for either word. For $U$ both endpoint signs at $\pm b$ equal $-1$. For $V$ the sign at $sb$ equals $+1$ and the opposite sign equals $-1$. Substitution gives $\Phi_U=0$, $\Phi_V=2$ in every row. If the polygons were identical, the two collar heights at the common vertex would agree in each sector arbitrarily close to it. This contradicts the L values. Thus the inclusion is proper.
+For $0<i<b$, $e(-i)=-e(i)$ and both signs agree with the primed word. Hence $S(a)-S(-a-1)=1$ and $S(a)-S(-a)=1+e(a)$ for either word. Also $S(b-1)-S(-b)=1$ for either word. For $U$ both endpoint signs at $\pm b$ equal $-1$. For $V$ the sign at $-sb$ equals $+1$ and the sign at $sb$ equals $-1$. Substitution gives $\Phi_U=0$, $\Phi_V=2$ in every row. If the polygons were identical, the two collar heights at the common vertex would agree in each sector arbitrarily close to it. This contradicts the L values. Thus the inclusion is proper.
 
 ## Verification boundary
 
-The finite implications use Z3 on integer arithmetic with no timeout or approximate inequalities. Run the wall, comparison and small-case programs in the README. The separate reflection regression tests finitely many orbits. Failure to obtain an unsatisfiable result aborts the corresponding program. The proof uses the solver as a trusted decision procedure. The Lean files independently prove the right-test simplification, parity and telescoping identities, index bounds, wall algebra, selected endpoint identities and propagation along positive paths. They do not formalize the cited billiard theorems, plane topology, the whole derivation or solver certificates. This is an expert-review submission.
+The finite implications use Z3 on integer arithmetic with no timeout or approximate inequalities. Run the wall, comparison and small-case programs in the README. The separate reflection regression tests finitely many orbits. Failure to obtain an unsatisfiable result aborts the corresponding program. The proof uses the solver as a trusted decision procedure. The appendix and the accompanying Lean files verify the arithmetic of the physical return independently of the Master Picture description. This is a proposed computer-assisted solution for expert review.
 
-### Formal scope of the integer word
+### Direct calculation of the physical return
 
-For all integers $0<a<b$, [FloorWord](FloorWord.lean) constructs $N$ and the exact right adjoint $I(t)=\lfloor((t+1)b-1)/(a+b)\rfloor$, including negative arguments. [Prefixes](Prefixes.lean) constructs $S$ on both half-lines. The shift law uses oddness of $a+b$ and the reflection identity uses the stated congruence witness for $D$.
+Here is an independent derivation of the partition used in Section 2. It also fixes the choice of nearest lift. It uses only integer arithmetic. The positive infinitesimal from that section is implemented by the odd first coordinate in the calculation below.
 
-[Residues](Residues.lean) clears the denominator $b$ before testing the partition. A quantity represented as an integer plus a positive infinitesimal is above a threshold precisely when its integer part is at least the threshold. [BlockCurrent](BlockCurrent.lean) proves zero contribution for every noninitial integer of the block. For the initial integer the test agrees with the jump and parity formula, and [ReturnSum](ReturnSum.lean) sums it up to the exact square cutoff. Thus Kite.left_formula proves twice the total of these signed partition tests equals the four-prefix expression under the baseline condition. The identification with the physical first-return graph, the remaining sector comparisons, confinement, and the topological conclusion still require separate verification.
+Multiply both physical coordinates by $b$. Every state under consideration has the form $(2t+1,b(2k+1))$ with $t,k$ integers. Use $(t,k)$ as its coordinates and $J(t,k)=(t,-1-k)$ for reflection in the horizontal axis. The return section is $t\ge0$ and $k=-1$ or $0$. Define
+
+$$
+L_k=\min(-ak,bk),\qquad R_k=\max(a(k+1),-b(k+1)).
+$$
+
+The following table follows by putting all three other vertices strictly to the right of the directed tangent from the state to the chosen vertex. For example, at the north vertex the two adjacent vertices require $2t+1<2bk$ and $2t+1<-2ak$. These imply the test at the opposite vertex. The odd first coordinate excludes equality. [Orientation](Orientation.lean) checks every vertex and uniqueness using all three determinants.
+
+| condition | vertex | next pair |
+|---|---|---|
+| $t<L_k$ | N | $(-1-t,-k)$ |
+| $t\ge R_k$ | S | $(-1-t,-2-k)$ |
+| $L_k\le t<R_k$, $k\ge0$ | E | $(a-1-t,-1-k)$ |
+| $L_k\le t<R_k$, $k<0$ | W | $(-b-1-t,-1-k)$ |
+
+Write $B$ for this reflection map. Direct substitution gives $BJB=J$. On the section set $Z=\lfloor t/b\rfloor$, $c=t-bZ$, $d=(Z+k+1)\bmod 2$, $j=2Z+d$, $K=Z+d-1$ and $w=c+bj=t+b(K+1)$. This parametrizes the section by all integers $w\ge0$. Indeed for $j=\lfloor w/b\rfloor$ and $Z=\lfloor j/2\rfloor$ the inverse is $(w-b(j-Z),(j-Z)\bmod 2-1)$. The involution $J$ adds $b$ to $w$ for even $j$ and subtracts $b$ for odd $j$.
+
+Write $M=a+b$, $h=\lfloor w/M\rfloor$, $y=w-hM$, $x=(y+2ha-b)\bmod M$. The first return to the section under $B$ itself takes an odd number of steps and sends $w$ to the point obtained by applying $J$ to the decoding of
+
+$$
+v=hM+M-1-x.
+$$
+
+To see this, ascend from the point representing $w$ by pairs SN until the height index is $K$, then by pairs SW until it is $h$. We have $k\le K$, $k\equiv K$ modulo two, $bK\le t<b(K+2)$ and $K\le h$. Before each SN pair, at index $i\le K-2$, the unchanged first index is at least $b(i+2)$. Before each SW pair, at index $K\le i<h$, the current first index $t+bK-bi$ lies between $a(i+1)$ inclusive and $b(i+2)$ exclusive. These are exactly sufficient for the stated pairs by the table. The only ascent step ending at height index zero from below by SW has negative first index. All intermediate states miss the section. The last pair of coordinates is $(T,h)$ with $T=y+ah-b$.
+
+Make the corresponding ascent starting at the point for $v$, to $(V,h)$. Both $T,V$ lie in $[ah-b,a(h+1))$, and $T+V=a-1+D M$ for some integer $D$, by the formula for $x$. These inequalities give $D\ge-1$. If $D\ge0$, connect $(T,h)$ to $J(V,h)$ by $D$ pairs EW and a final E. For each remaining pair, the current first index $T'$ satisfies $T'+V=a-1+D'M$ for $D'\ge1$. This implies $T'\ge M-ah$ and the table gives EW, decreasing $T'$ by $M$. A pair can occur only when $h>0$. At the last E one has $T'=a-1-V\ge-ah$. If $D=-1$ then $T+V=-b-1$ and both are negative. The table gives $B(J(V,h))=(T,h)$ by W. The reversed second ascent therefore overlaps the first by one edge at the join. Omit that repeated edge when joining the two paths. The reversibility identity gives the rest of the path. In either case the count is odd and there is no intermediate section hit. See [Ascent](Ascent.lean), [Middle](Middle.lean), [OddReturn](OddReturn.lean) and [FirstReturn](FirstReturn.lean). Two such trips therefore give exactly the first return for $B^2$.
+
+For clarity, write $\sigma=1$ if $\lfloor v/b\rfloor$ is even and $\sigma=-1$ otherwise. The input to the second trip is $v+\sigma b$. Let $r$ be the change in its block number from $h$. Its output before the final $J$ is
+
+$$
+w'=w+la+(2r-\sigma+l)b.
+$$
+
+Here $r,l$ are uniquely determined by requiring the following two integers to lie in $[0,M)$,
+
+$$
+M-1-x+\sigma b-rM,\qquad y-\sigma b-r(a-b)+lM.
+$$
+
+The first is the new input residue. Adding the two expressions and $2(h+r)a-b+1$ gives a multiple of $M$, which proves the second is the output residue. In particular for $\sigma=1$ we have $r=1$ if $x<b$, and $r=0$ otherwise. In the first case $l=1$ exactly for $y<a$, in the second exactly for $y<b$. Otherwise $l=0$. For $\sigma=-1$, $r=-1$ if $x\ge a$ and $r=0$ otherwise. Then $l$ is zero or minus one. Since $v=(j+1)b-1-(x+y-c-a)$, the positive sign criterion is exactly the parity test in Section 2.
+
+Set $f=\lfloor(c+la)/b\rfloor$, $j'=j+2r-\sigma+l+f$. Decoding $w'$ and applying $J$ gives lattice increment
+
+$$
+(l,\ \lfloor j'/2\rfloor-\lfloor j/2\rfloor-f).
+$$
+
+Both coordinates are in $[-1,1]$ by the preceding cases. For $l=1$ the second coordinate is $1$ precisely when $x<b$, $y<a$ and either $j$ is odd or $c+a<b$. It is $-1$ precisely when $x\ge b$, $y<b$, $j$ is even and $c+a\ge b$. These are the diagonal tests of Section 3 after applying the parity rule. The determinant gives an integral inverse for the two columns of the adjacent pair. Hence alternative lifts differ by $w_0(b,-a)$ with $w_0$ integral, and the second physical coordinate forces $w_0$ even. For a nonzero difference the alternative first increment has magnitude at least $2b-1\ge3$. This proves strict uniqueness of the nearest lift. The same argument applies to the child using the reversed pair.
+
+### What the formal proof covers
+
+[PhysicalMoves](PhysicalMoves.lean) defines a move by existence of a trajectory using the supporting vertex, a least positive even return time, and minimization of squared lattice distance over all lifts. [Reversal](Reversal.lean) and [PhysicalGraph](PhysicalGraph.lean) identify the two tests at each lattice vertex with the forward and reversed incoming arrows. [RayCut](RayCut.lean) counts intersections below a sample point by their signed direction. Left endpoints are indexed by $j$ and the two parities enumerate both directions once. For a right-to-left edge the same intersection test is made from its left endpoint with reversed slope and negative weight. At a sample $(X,Y)/8$ relative to a square, the inequality is $8n'+d_y X<8n+Y$ with $n'$ the left endpoint row. The four sample numerators are $(1,4),(4,1),(4,7),(7,4)$. The result stabilizes once the upper cutoff exceeds $2Z+2$. [PhysicalHeights](PhysicalHeights.lean) proves the equality with all four formulas for these signed rays. The proof includes absent tests at $Z=-1$ and the empty range below it.
+
+[ChangeTable](ChangeTable.lean) and [FareyPrefix](FareyPrefix.lean) prove the four changed-index cases, signs and fixed-anchor correction. [DoorSeparation](DoorSeparation.lean) and the theorem **physical_door** give the two different ray counts at the proposed door for every input pair, without a geometric assumption. [BoxModel](BoxModel.lean), [LocalEvents](LocalEvents.lean), [ChildEvents](ChildEvents.lean) and [WallIdentities](WallIdentities.lean) establish the anchor bounds, local inverse ranges and wall identities. [TailReduction](TailReduction.lean) proves that for a fixed parent and determinant sign, any two children with denominator at least $6b$ give identical four ray counts in every admissible square.
+
+The remaining gaps in Lean include certification of the finite comparisons, the passage from the full graph to the component through the origin, the location of the door on that component, and the planar argument for containment and strictness. The two different counts alone do not establish nesting.

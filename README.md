@@ -2,7 +2,7 @@
 
 [Proposed proof](submission/Proof.md) · [Official question](https://openrsi.foundation/openrsi-physics/#commons/p/PC-4688) · [Local run](local_checks.txt)
 
-For every pair in the question the smaller-denominator polygon is properly contained, with shared boundary allowed. This is a proposed computer-assisted solution for expert review. The argument compares the height of the entire oriented graph, computed from a signed sum of floors. The geometry uses Schwartz's embedding, master picture and hexagrid theorems.
+For every pair in the question the smaller-denominator polygon is properly contained, with shared boundary allowed. This is a proposed computer-assisted solution for expert review. The argument compares the height of the entire oriented graph, computed from a signed sum of floors. The geometric part uses Schwartz's embedding and hexagrid theorems. An independent direct derivation of the first-return rule appears in the appendix.
 
 ## Reproduce
 
@@ -24,7 +24,13 @@ python3 submission/small.py
 
 Expect 40 and 2 unsatisfiable integer problems and the finite tally in Section 5. The optional independent regression in submission/reflections.py is also included in verify.py. It starts from tangencies, without using the master partition to generate arrows. No input data files are needed.
 
-[Current.lean](submission/Current.lean) and [Nesting.lean](submission/Nesting.lean) use Lean Std. Together with [FloorWord](submission/FloorWord.lean), [Prefixes](submission/Prefixes.lean), [ReturnSum](submission/ReturnSum.lean), [Residues](submission/Residues.lean) and [BlockCurrent](submission/BlockCurrent.lean) they prove 48 supporting statements. The main new result is the exact four-prefix formula for the signed partition tests on the left side of a square. No full formalization of polygon nesting is claimed. The manuscript gives the reduction to integer arithmetic and the proof linking all parts. Z3 and the geometric arguments are outside Lean. Physics Commons classifies this problem as V6 without a supplied checker.
+The 46 Lean modules use Std. The audit covers 225 theorems. Three results delineate the current scope.
+
+- [PhysicalHeights](submission/PhysicalHeights.lean) proves **physical_sectors**, identifying signed ray counts from actual supporting-vertex reflections, first even returns and nearest lifts with all four sector formulas. Its **physical_door** theorem gives doubled left heights 0 and 2 at the proposed door.
+- [ChangeTable](submission/ChangeTable.lean) and [FareyPrefix](submission/FareyPrefix.lean) prove the local Farey changes and their signed prefix correction. [ChildEvents](submission/ChildEvents.lean) bounds the indices used in comparison.
+- [TailReduction](submission/TailReduction.lean) proves exact equality of the four physical ray counts for two same-sign children with denominators at least six times the parent denominator on every admissible square.
+
+**Formal status** remains incomplete. The solver results and finite enumeration have no Lean certificates yet. Graph embedding, the door crossing by the origin component and the passage to nested closed regions also remain outside the formal result. Physics Commons classifies this problem as V6 without a supplied checker.
 
 [Work log](log.md) · [Selected redacted technical calls and outputs](trace/tools.jsonl)
 
