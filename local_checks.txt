@@ -72,6 +72,7 @@ b3e8d067e34eccd85da9309464881ff2c33a47625c0292e7a8be1ee6c4473043  MLoss.lean
 4248aa74280ab67ae668b34281b5cc6f29b4c512afdca1c9ffecf24ebfdb4a3b  Nearest.lean
 4f1fc79eeba97d2b7daa273b3ddfbddc16b74cd1bfd95fda41b3aaa35ae9a72d  Nesting.lean
 16f49cfe629450b1769a20bc053349a098af56d9b9a76f99c94d6dac63df17ed  OddReturn.lean
+194cde2f97559ed48f88a1cea5ef4c182f7b6d1a0a85093bd0bd2efe5cf42d50  OrbitClosure.lean
 0abb89755e8e58980f29b084e4e1e44a1ed2f8a21e5ae7e61df64d6894b352f0  Orientation.lean
 52fb8d78016d6b90d7a6815c77904546139c1e2f085f06e8c62affd7d6f8739d  Origin.lean
 3ea4da43bd3ca7fae7a5b79cd5452d2f58b0d00dc81f9d764c6cf333403cde65  PhysicalGraph.lean
@@ -518,6 +519,13 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.strip_info' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.center_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.odd_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.finite_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.near_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_closes_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_no_retrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_simple_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.oriented_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.support_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.origin_ray' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -24,7 +24,7 @@ python3 submission/small.py
 
 Expect 40 and 2 unsatisfiable integer problems and the finite tally in Section 5. The optional independent regression in submission/reflections.py is also included in verify.py. It starts from tangencies, without using the master partition to generate arrows. No input data files are needed.
 
-The 112 Lean modules use Std. The audit covers 561 theorems. The following results delineate the current scope.
+The 113 Lean modules use Std. The audit covers 568 theorems. The following results delineate the current scope.
 
 - [PhysicalHeights](submission/PhysicalHeights.lean) proves **physical_sectors**, identifying signed ray counts from actual supporting-vertex reflections, first even returns and nearest lifts with all four sector formulas. Its **physical_door** theorem gives doubled left heights 0 and 2 at the proposed door.
 - [ChangeTable](submission/ChangeTable.lean) and [FareyPrefix](submission/FareyPrefix.lean) prove the local Farey changes and their signed prefix correction. [ChildEvents](submission/ChildEvents.lean) bounds the indices used in comparison.
@@ -32,6 +32,7 @@ The 112 Lean modules use Std. The audit covers 561 theorems. The following resul
 - [RelativeCell](submission/RelativeCell.lean), [ComparisonInput](submission/ComparisonInput.lean) and [ExitCases](submission/ExitCases.lean) connect the normalized cell calculations to physical rays. [Origin](submission/Origin.lean) and [Conservation](submission/Conservation.lean) prove the initial arrows, initial left height and vertex conservation.
 - [WallLemma](submission/WallLemma.lean) proves confinement across every side. [LargeComparison](submission/LargeComparison.lean) proves **full_comparison** for the four signed counts on all admissible squares. The direct proof uses the two inverse indices and the signed prefix correction. It requires no solver certificate.
 - [PositiveInclusion](submission/PositiveInclusion.lean) proves **positive_path_inclusion** for all allowed pairs of fractions. Every triangle in the positive component of the parent origin triangle lies in the corresponding child component and its height cannot decrease.
+- [OrbitClosure](submission/OrbitClosure.lean) constructs the orbit from the actual arrows and excludes loops of one or two steps. The conditional result **orbit_simple_of_corners** proves that if every vertex touches a triangle reached by a positive path, the orbit returns with no repeated vertices before the first return. Establishing this incidence along the orbit remains open.
 
 **Formal status** remains incomplete. The last statement concerns a component of triangles. The geometric identification with the polygon, its door crossing, and proper inclusion of the closed regions remain outside Lean. Physics Commons classifies the problem as V6 without a supplied checker.
 

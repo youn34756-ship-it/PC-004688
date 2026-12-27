@@ -50,3 +50,9 @@ After normalizing final newlines the full seven-module replay and both audits pa
 - Combined the four inequalities with the wall lemma. The resulting positive_path_inclusion theorem takes the two original rational parameters with their arithmetic hypotheses. It concludes inclusion for the positive triangle components. The geometric identification of the polygon, the door argument and proper closed-region inclusion remain open in Lean.
 - Built the 112 modules in two independent clean work directories, first the common prefix and certificate chains, then their new dependents. Direct compilation and Lake both succeeded without warnings. Both verifier runs audited 561 theorem dependencies and reproduced all 42 external queries, 103096 small-square comparisons and 166124 reflection-sector checks. The formal proof uses none of these external checks as a hypothesis.
 - The official status snapshot dated 18:19:29 UTC lists PC-4688 as free. Checked all issue states and the contributions index by problem number. No matching submission located. No public release.
+
+## 27 December 2026, orbit construction
+
+- Constructed a forward orbit for the physical arrows and proved it never holds still or immediately reverses. The proof cancels a hypothetical repetition back to the explicit origin arrows.
+- Built a finite list containing every corner of every positively reachable triangle. If each orbit vertex is one such corner, then an earliest return exists, has period at least three and visits distinct vertices until that return. The corner hypothesis still needs proof.
+- Extended both independent builds with OrbitClosure and rechecked the entire 568-statement audit, source hashes, generated certificates and independent regressions. No publication.

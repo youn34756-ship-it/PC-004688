@@ -1,4 +1,4 @@
-import PositiveInclusion
+import OrbitClosure
 #print axioms Kite.frame_coherent
 #print axioms Kite.anchor_normal
 #print axioms Kite.normal_floor
@@ -397,6 +397,13 @@ import PositiveInclusion
 #print axioms Kite.strip_info
 #print axioms Kite.center_bounds
 #print axioms Kite.odd_trip
+#print axioms Kite.orbit_exists
+#print axioms Kite.orbit_cancel
+#print axioms Kite.finite_repeat
+#print axioms Kite.near_finite
+#print axioms Kite.orbit_closes_of_corners
+#print axioms Kite.orbit_no_retrace
+#print axioms Kite.orbit_simple_of_corners
 #print axioms Kite.oriented_factor
 #print axioms Kite.support_vertex
 #print axioms Kite.origin_ray

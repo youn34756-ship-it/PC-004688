@@ -10,8 +10,8 @@ for b in range(2,20):
     assert (src / f"Grid{b:02}.lean").read_text(encoding="utf8") == emit(b)
 files = sorted(src.glob("*.lean"))
 names = [n for f in files for n in re.findall(r"^theorem (\S+)", f.read_text(encoding="utf8"),re.M)]
-assert len(names) == len(set(names)) == 561
-assert Path("Audit.lean").read_text().splitlines() == ["import PositiveInclusion"] + ["#print axioms Kite."+n for n in names]
+assert len(names) == len(set(names)) == 568
+assert Path("Audit.lean").read_text().splitlines() == ["import OrbitClosure"] + ["#print axioms Kite."+n for n in names]
 record = Path("local_checks.txt").read_text()
 for f in files + list(src.glob("*.py")) + [src/"Proof.md"]:
     data = f.read_bytes()
@@ -29,4 +29,4 @@ for name,count in [("wall",40),("compare",2),("small",0),("reflections",0)]:
     print(log,flush=True)
     assert log.strip() in record
     assert log.count("unsat")==count
-print("561 theorem dependencies audited. All 42 queries, small cases and direct reflection regression passed.")
+print("568 theorem dependencies audited. All 42 queries, small cases and direct reflection regression passed.")

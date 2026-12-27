@@ -110,6 +110,7 @@ lean -j4 -o LowerShift.olean LowerShift.lean
 lean -j4 -o LowerResult.olean LowerResult.lean
 lean -j4 -o LargeComparison.olean LargeComparison.lean
 lean -j4 -o PositiveInclusion.olean PositiveInclusion.lean
+lean -j4 -o OrbitClosure.olean OrbitClosure.lean
 lean -j4 -o Audit.olean Audit.lean
 'Kite.frame_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.anchor_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -509,6 +510,13 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.strip_info' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.center_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.odd_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.finite_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.near_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_closes_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_no_retrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_simple_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.oriented_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.support_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.origin_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
