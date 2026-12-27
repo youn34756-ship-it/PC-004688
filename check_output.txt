@@ -44,7 +44,21 @@ lean -j4 -o WallIdentities.olean WallIdentities.lean
 lean -j4 -o TailWord.olean TailWord.lean
 lean -j4 -o EventWindow.olean EventWindow.lean
 lean -j4 -o TailReduction.olean TailReduction.lean
+lean -j4 -o AnchorFrame.olean AnchorFrame.lean
+lean -j4 -o EventCertificate.olean EventCertificate.lean
+lean -j4 -o RelativeCell.olean RelativeCell.lean
+lean -j4 -o LocalWords.olean LocalWords.lean
+lean -j4 -o ComparisonInput.olean ComparisonInput.lean
+lean -j4 -o ExitCases.olean ExitCases.lean
+lean -j4 -o Origin.olean Origin.lean
+lean -j4 -o Conservation.olean Conservation.lean
 lean -j4 -o Audit.olean Audit.lean
+'Kite.frame_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.anchor_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.normal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.shifted_sign' depends on axioms: [propext, Quot.sound]
+'Kite.shifted_prefix' depends on axioms: [propext, Quot.sound]
+'Kite.frame_changes' depends on axioms: [propext, Quot.sound]
 'Kite.south_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.paired_north' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.paired_west' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -69,6 +83,14 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.box_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.box_words' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.child_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.adjusted_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.corrected_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.comparison_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.dual_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.arrow_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flow_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.arrow_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.encode_decode' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.decode_encode' depends on axioms: [propext, Quot.sound]
 'Kite.two_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -95,6 +117,10 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.low_value' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.door_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.door_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.last_back_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.relative_level' depends on axioms: [propext, Quot.sound]
+'Kite.relative_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.relative_diag_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.child_window' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.event_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.stable_event' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -105,6 +131,8 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.join_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.trip_count' depends on axioms: [propext, Quot.sound]
+'Kite.exit_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.wall_input' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.parity_of_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.from_even' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.mirror_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -144,6 +172,10 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.event_back' depends on axioms: [propext]
 'Kite.neighbor_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.exit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.child_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.prefix_window' depends on axioms: [propext, Quot.sound]
+'Kite.certificate_window' depends on axioms: [propext, Quot.sound]
+'Kite.cell_window' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.east_step' depends on axioms: [propext]
 'Kite.west_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.middle_path' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -167,6 +199,10 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.odd_trip' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.oriented_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.support_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.origin_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.strip_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.origin_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.origin_arrows' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.rem_eq' depends on axioms: [propext, Quot.sound]
 'Kite.row_line' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.test_point' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -198,6 +234,9 @@ lean -j4 -o Audit.olean Audit.lean
 'Kite.ray_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.pulse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.ray_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.offsets_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.cell_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.coordinates_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.rem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.initial_y' depends on axioms: [propext, Quot.sound]
 'Kite.initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

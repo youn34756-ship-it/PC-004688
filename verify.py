@@ -6,8 +6,8 @@ if not __debug__:
 src = Path("submission")
 files = sorted(src.glob("*.lean"))
 names = [n for f in files for n in re.findall(r"^theorem (\S+)", f.read_text(encoding="utf8"),re.M)]
-assert len(names) == len(set(names)) == 225
-assert Path("Audit.lean").read_text().splitlines() == ["import TailReduction"] + ["#print axioms Kite."+n for n in names]
+assert len(names) == len(set(names)) == 256
+assert Path("Audit.lean").read_text().splitlines() == ["import Conservation"] + ["#print axioms Kite."+n for n in names]
 record = Path("local_checks.txt").read_text()
 for f in files + list(src.glob("*.py")) + [src/"Proof.md"]:
     data = f.read_bytes()
@@ -25,4 +25,4 @@ for name,count in [("wall",40),("compare",2),("small",0),("reflections",0)]:
     print(log,flush=True)
     assert log.strip() in record
     assert log.count("unsat")==count
-print("225 theorem dependencies audited. All 42 queries, small cases and direct reflection regression passed.")
+print("256 theorem dependencies audited. All 42 queries, small cases and direct reflection regression passed.")

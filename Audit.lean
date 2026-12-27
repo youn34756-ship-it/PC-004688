@@ -1,4 +1,10 @@
-import TailReduction
+import Conservation
+#print axioms Kite.frame_coherent
+#print axioms Kite.anchor_normal
+#print axioms Kite.normal_floor
+#print axioms Kite.shifted_sign
+#print axioms Kite.shifted_prefix
+#print axioms Kite.frame_changes
 #print axioms Kite.south_step
 #print axioms Kite.paired_north
 #print axioms Kite.paired_west
@@ -23,6 +29,14 @@ import TailReduction
 #print axioms Kite.box_table
 #print axioms Kite.box_words
 #print axioms Kite.child_offsets
+#print axioms Kite.adjusted_window
+#print axioms Kite.corrected_base
+#print axioms Kite.comparison_input
+#print axioms Kite.dual_point
+#print axioms Kite.arrow_target
+#print axioms Kite.predecessor
+#print axioms Kite.flow_balance
+#print axioms Kite.arrow_injective
 #print axioms Kite.encode_decode
 #print axioms Kite.decode_encode
 #print axioms Kite.two_strips
@@ -49,6 +63,10 @@ import TailReduction
 #print axioms Kite.low_value
 #print axioms Kite.door_phi
 #print axioms Kite.door_separation
+#print axioms Kite.last_back_iff
+#print axioms Kite.relative_level
+#print axioms Kite.relative_event_iff
+#print axioms Kite.relative_diag_eq
 #print axioms Kite.child_window
 #print axioms Kite.event_diag
 #print axioms Kite.stable_event
@@ -59,6 +77,8 @@ import TailReduction
 #print axioms Kite.join_arms
 #print axioms Kite.overlap
 #print axioms Kite.trip_count
+#print axioms Kite.exit_cases
+#print axioms Kite.wall_input
 #print axioms Kite.parity_of_pair
 #print axioms Kite.from_even
 #print axioms Kite.mirror_witness
@@ -98,6 +118,10 @@ import TailReduction
 #print axioms Kite.event_back
 #print axioms Kite.neighbor_offsets
 #print axioms Kite.exit_bounds
+#print axioms Kite.child_inside
+#print axioms Kite.prefix_window
+#print axioms Kite.certificate_window
+#print axioms Kite.cell_window
 #print axioms Kite.east_step
 #print axioms Kite.west_step
 #print axioms Kite.middle_path
@@ -121,6 +145,10 @@ import TailReduction
 #print axioms Kite.odd_trip
 #print axioms Kite.oriented_factor
 #print axioms Kite.support_vertex
+#print axioms Kite.origin_ray
+#print axioms Kite.strip_zero
+#print axioms Kite.origin_returns
+#print axioms Kite.origin_arrows
 #print axioms Kite.rem_eq
 #print axioms Kite.row_line
 #print axioms Kite.test_point
@@ -152,6 +180,9 @@ import TailReduction
 #print axioms Kite.ray_mask
 #print axioms Kite.pulse_eq
 #print axioms Kite.ray_split
+#print axioms Kite.offsets_correct
+#print axioms Kite.cell_formula
+#print axioms Kite.coordinates_formula
 #print axioms Kite.rem_range
 #print axioms Kite.initial_y
 #print axioms Kite.initial_iff

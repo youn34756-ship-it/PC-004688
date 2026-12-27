@@ -24,11 +24,12 @@ python3 submission/small.py
 
 Expect 40 and 2 unsatisfiable integer problems and the finite tally in Section 5. The optional independent regression in submission/reflections.py is also included in verify.py. It starts from tangencies, without using the master partition to generate arrows. No input data files are needed.
 
-The 46 Lean modules use Std. The audit covers 225 theorems. Three results delineate the current scope.
+The 54 Lean modules use Std. The audit covers 256 theorems. The following results delineate the current scope.
 
 - [PhysicalHeights](submission/PhysicalHeights.lean) proves **physical_sectors**, identifying signed ray counts from actual supporting-vertex reflections, first even returns and nearest lifts with all four sector formulas. Its **physical_door** theorem gives doubled left heights 0 and 2 at the proposed door.
 - [ChangeTable](submission/ChangeTable.lean) and [FareyPrefix](submission/FareyPrefix.lean) prove the local Farey changes and their signed prefix correction. [ChildEvents](submission/ChildEvents.lean) bounds the indices used in comparison.
 - [TailReduction](submission/TailReduction.lean) proves exact equality of the four physical ray counts for two same-sign children with denominators at least six times the parent denominator on every admissible square.
+- [RelativeCell](submission/RelativeCell.lean), [ComparisonInput](submission/ComparisonInput.lean) and [ExitCases](submission/ExitCases.lean) connect the normalized cell calculations to physical rays. [Origin](submission/Origin.lean) and [Conservation](submission/Conservation.lean) prove the initial arrows, initial left height and vertex conservation.
 
 **Formal status** remains incomplete. The solver results and finite enumeration have no Lean certificates yet. Graph embedding, the door crossing by the origin component and the passage to nested closed regions also remain outside the formal result. Physics Commons classifies this problem as V6 without a supplied checker.
 
