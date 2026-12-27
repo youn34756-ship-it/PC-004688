@@ -5,6 +5,8 @@ $$P_U\subsetneq P_V.$$
 
 The question appears in [Schwartz, *Outer Billiards on Kites*, p. 14, Fig. 1.5](https://www.math.brown.edu/reschwar/Papers/kite.pdf) and [the Luminy notes, Fig. 4.4](https://www.math.brown.edu/reschwar/MathNotes/luminy.pdf). All chapter and theorem references below are to the linked book. We use the full arithmetic graph. Its other components can cross the old boundary as the parameter changes, so comparing just the local edge directions would require care. The invariant compared here is the signed height of the full graph on each side of every diagonal. Sections 4 and 5 have two independent checks. The integer programs test the stated implications. The Lean appendix gives a direct proof, with kernel evaluation for the bounded parent denominators.
 
+**Formal route.** [Kite.pc4688](PC4688.lean) proves the full assertion. The appendix derives the physical rule and supplies the direct geometric argument. The shorter exposition in §§1 and 6 also records the original motivation from Schwartz.
+
 ## 1. Current and sectors
 
 Temporarily take $A=a/b$. Use the oriented graph of (2.9)–(2.10). The offset $1/b$ in the physical first coordinate is equivalent to $0^+$ by the convention there. Lift increments have coordinates in $\{-1,0,1\}$. The embedding theorem (2.4) and Lemma 2.5 give disjoint embedded polygons, with isolated vertices and any retraced edges irrelevant to the oriented current. Reversing the tangency convention reverses the arrows and leaves the regions unchanged. We use the arrows with $(-1,1)\to(0,0)\to(1,1)$.
@@ -159,7 +161,7 @@ For $0<i<b$, $e(-i)=-e(i)$ and both signs agree with the primed word. Hence $S(a
 
 ## Verification boundary
 
-The Lean proof of the wall and comparison lemmas uses Std. The additional integer programs use Z3 without a timeout. They provide independent computational checks. The separate reflection regression tests finitely many orbits. Failure to obtain an unsatisfiable result aborts the corresponding solver program. The argument for the physical return below avoids the Master Picture description. The planar and door arguments still require expert review.
+The Lean proof of the wall and comparison lemmas uses Std. The additional integer programs use Z3 without a timeout. They provide independent computational checks. The separate reflection regression tests finitely many orbits. Failure to obtain an unsatisfiable result aborts the corresponding solver program. The argument for the physical return below avoids the Master Picture description. The complete Lean argument below replaces the two geometric inputs from the book with direct proofs. The formalization and its correspondence with the research question are offered for expert review.
 
 ### Direct calculation of the physical return
 
@@ -255,4 +257,50 @@ Only an increase in $U_*$ remains to consider. An old negative or new positive h
 
 [LargeComparison](LargeComparison.lean) joins the two denominator ranges. [PositiveInclusion](PositiveInclusion.lean) proves **positive_path_inclusion** from the original arithmetic hypotheses. Every triangle reached from the specified origin triangle by a positive path for the parent has a positive path for the child, with at least the old height. The proof does not invoke the external integer programs.
 
-**Remaining formal boundary.** This result concerns triangles and signed physical ray counts. Identifying the inner collar of the embedded origin polygon, placing the door on that component, and proving proper inclusion of the closed planar regions still require the geometric arguments of Sections 1 and 6. Neither the path theorem nor the two door counts alone prove the original conclusion in Lean.
+### From the full current to a single polygon
+
+Here is the remainder of the formal proof. It supplies an alternative to the use of the embedding theorem in §1 and the hexagrid argument in §6. In particular, different components of a full graph need never be matched between slopes.
+
+Use undoubled integer heights in this paragraph. For each directed unit or diagonal edge take the indicator of an arrow minus that of the reverse arrow. Call the resulting current $D$. It is skew, has zero sum at each vertex and is zero below the baseline. Two tests for one row correspond to the outward and reversed inward arrows, so their signed sum counts exactly this current, even for a retraced pair. The sum of the three rightward currents at $(m,n)$ is the first difference in $n$ of the left-sector height. Inside the square, if the two diagonal currents directed to the right are $U,D'$ (rising and falling), its values are
+$$(L,B,T,R)=(L,L-U,L+D',L-U+D').$$
+[Weights](Weights.lean) and [Column](Column.lean) give this calculation directly from the return tests.
+
+Take the difference of the values in the two wedges to the left and right of each oriented ray leaving a vertex. For instance the NE difference is $L-B$ in the square above and to the right. All eight differences telescope at the vertex. The identity $L+R=B+T$ makes these differences skew under edge reversal, including for diagonals. The formulas above recover the rightward currents and hence the leftward ones. The remaining discrepancy is vertical, skew and conserved, hence constant along each vertical line and zero by starting sufficiently low. [Reconstruction](Reconstruction.lean) proves this also for a current restricted to a loop, using its own column sums.
+
+Let $C$ be the origin component of positive triangles from the comparison theorem. When two neighbors have different membership in $C$, the one in $C$ has positive height and the other has nonpositive height. A jump has magnitude at most one. Thus every nonzero difference of the indicator of $C$ equals the corresponding current. Moreover one of the two diagonal currents in each square is zero by the event tests. The resulting two pairs of equal neighboring heights give equal membership within each pair. This proves the opposite-sector identity for the indicator as well.
+
+The difference across the NE ray at the origin is one, since the L and B values there are one and zero. At the next vertex the reversed difference is negative. Conservation forces a positive one and it must be on the unique outgoing arrow. Iteration gives this on every edge of the actual orbit, so every orbit vertex touches $C$. The wall bound makes the set of such corners finite. For an individual slope, [OrbitLoop](OrbitLoop.lean) constructs an admissible neighbor to apply that bound. Repetitions cancel backwards by uniqueness of the predecessor. The earliest positive return therefore gives a loop of distinct vertices. The initial arrows exclude periods one and two. See [Subfield](Subfield.lean), [Propagation](Propagation.lean) and [OrbitClosure](OrbitClosure.lean).
+
+Write $O$ for triangles reachable from the origin B triangle while avoiding $C$, and $H$ for the complement of $O$. A jump of the indicator of $H$ has its two sides in $C$ and $O$, since an adjacent triangle outside $C$ could simply be added to the path. Its nonzero differences are therefore retained differences of the indicator of $C$. The same skewness and propagation argument gives the full origin loop within this boundary. Integrate just the oriented loop current as above to obtain $W$. Its origin L and B values are one and zero. Along any path inside $C$ or inside $O$ the loop cannot cross a step, so $W$ is one throughout $C$ and zero throughout $O$. Thus every jump of the indicator of $H$ agrees with $W$ and conversely every loop edge is a jump. The difference is constant on the connected triangulation and zero at the origin. This proves $W=1_H$ in [TriangleRegion](TriangleRegion.lean). Enlarging $C$ can only shrink $O$. Consequently the comparison theorem implies inclusion for the nonzero loop counts, even when there are holes in $C$.
+
+### A staircase certifying strictness
+
+Return to the doubled heights of §3. For an individual slope $a/b$ let
+$$E(r)=r-N(r)-1,\quad d=m-E(r),\quad F=t_2-N(r),\quad J=N(z+1)-N(r)-2h.$$
+The target value $T_0(m)$ is 2 for $m<a$ and 0 otherwise. In each nonnegative row follow the first column with $d\ge0$. For the recurrence allow either $d=0$ or
+$$d=1,\quad F=0,\quad N(r)-N(r-1)=2.$$
+These are the two cases of **AxisCell**. Eastward $d$ increases by one or two, with a two-step increase requiring the latter two conditions at the destination. The first column in row zero is zero. On moving north, $r$ drops by one or two. For the new index $r'$ the changes of $F,d$ are $N(r)-N(r')-2$ and $r-r'-(N(r)-N(r'))$. Using the increments 1 or 2 and $0\le F\le1$ gives two possibilities from an AxisCell. Either we land at $d=F=0$ or we land at $d=-1$ with forward increment two at $r'$, and move east once to the first column. This is [AxisStep](AxisStep.lean).
+
+For $m,n\ge0$, $h<2b$ the relevant cells have $-2b<r<0$ and $m<b$. The threshold $E(r)<a$ is equivalent to $r\ge-b$. Reflection gives
+$$N(-r)=-N(r)-1+[r=-b],\qquad
+ S(-r-1)-S(r)=\begin{cases}1&r\ge-b,\\-1&r<-b.\end{cases}$$
+The second identity follows by pairing reflected terms and using the change of sign after translation by $b$. Also $S(m)-S(-m-1)=1$. Here are the substitutions in the inverse and diagonal tests, proved in [AxisSigns](AxisSigns.lean), [AxisLeft](AxisLeft.lean), [AxisView](AxisView.lean) and [AxisBridge](AxisBridge.lean).
+
+* At $d=0$, $z=-r-1$ and $J=1$ except possibly at $r=-b,m=a-1$, where the falling test is excluded separately. At $d=1$ under the extra conditions above, $z=-r$ and $J=1$. In both cases $L=T=T_0(m)$. At $d=F=0$ with $n>0$, B and R also equal this value.
+* On the intervening square with $d=-1$ and forward increment two, provided $m+1\ne a$, $z=-r-2$, $J=1$ and $\Phi=T_0(m+1)+e(r)-e(m+1)$. Twice the rising contribution is $e(r)-e(m+1)$ and the falling contribution vanishes. Hence $B=R=T_0(m+1)$.
+
+Follow L to T, then B of the next row, then either L there or R and the next L to the east. For first columns below $a$ this stays positive starting at the origin. Such columns have $h<2b$ by the threshold bound. An allowed $d=1$ cell that is not the first has a $d=F=0$ predecessor to its west and is also accessible at positive row index. Starting instead at any allowed cell with $m\ge a$, the same northward route stays outside $C$ until $h\ge2b$, since $h$ increases by at least one each step. The wall bound then permits a path outside $C$ to the far right, down below the baseline and back to the origin B triangle. Neither route needs the intervening-square formula when $m+1=a$. See [HighExterior](HighExterior.lean), [DarkAxis](DarkAxis.lean) and [DoorPaths](DoorPaths.lean).
+
+Apply the endpoint computations of §6 to $(a,j)$ for both slopes. They give an AxisCell for each, with $j>0$. The determinant and parity imply $p>a$. Thus its L triangle belongs to the parent's $O$ and to the child's $C$. This gives loop counts 0 and 1 in [StrictTriangle](StrictTriangle.lean).
+
+### Straight segments and the closed region
+
+[Embedded](Embedded.lean) proves injectivity on the half-open edges of a lap, including the parameter along each segment. An interior point cannot be a lattice vertex. If two segment interiors meet, their projections in each coordinate have the same unordered endpoints, since the coordinate either stays integral or lies strictly between consecutive integers. Hence the edges coincide up to reversal or are the two diagonals of one square. The latter is impossible by the current tests, and reverse traversal is excluded by the orbit.
+
+We use the winding-number definition of the closed region of a simple polygon, the closure of the set with nonzero signed crossing count. For a point $(X,Y)$ a rightward edge from $(i,j)$ to $(k,l)$ contributes one if
+$$i\le X<k,\qquad j+(X-i)(l-j)<Y.$$
+Every rightward edge has $k-i=1$. Subtract the test in reverse order to include leftward edges. This half-open convention assigns each generic crossing once and handles shared abscissas. [Perturb](Perturb.lean) defines **polygonRegion** on the real plane using only this finite sum and closure.
+
+For a generic point in a unit square write its relative coordinates as $(u,v)$, both strictly between zero and one, off both diagonals. The left-column sum through row $n$ needs two corrections. Subtract the rising current if $v<u$ and add the falling one if $u+v>1$. [LapColumn](LapColumn.lean) and [RayCount](RayCount.lean) prove that the resulting finite sum over one lap is precisely $W$ in the selected triangle. For an arbitrary point the perturbation $(X+t,Y-2t)$ is generic and preserves the half-open count for all sufficiently small positive $t$. Indeed the abscissa moves right and the ordinate drops faster than the ordinate of any nonvertical edge. [RayClosure](RayClosure.lean) therefore proves equality of the two closures. Generic inclusion passes to these closures. The entire open L triangle found above misses the parent closure and belongs to the child region, with explicit witness $(a+1/4,j+1/2)$ in [ClosedNesting](ClosedNesting.lean).
+
+[PC4688](PC4688.lean) combines existence, simplicity and proper inclusion. Its only input conditions are the two strict fraction ranges, the denominator order, the two even products and determinant $\pm1$. The determinant already implies reduction. The orbit predicate starts at the origin and uses the physical first return and strictly nearest lift at every step. No polygon hypotheses need to be supplied by the reader.

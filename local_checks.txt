@@ -3,6 +3,12 @@ Python 3.10.12
 5.5.0
 39f26f9c22e706d5459b9fc904477c4ba9404eacde9f17fd1c9922d398571def  AnchorFrame.lean
 23712d2cd59be77fe2955a09586a6a85c47432f267b1868eb552393692168045  Ascent.lean
+a2575bf175347b17139a4ff2e2f0769ba58b1ec95c04089e5bedb6df40cbea8f  Axis.lean
+1fc156751e299ecb799ab7d4b4814aa1e1d95420cfb6da9cf6aaa5d0c0a44e25  AxisBridge.lean
+4cdb714dbcf0e87d095a93914339c189bd5376beb92f3a2c99f5ed65743eb7e2  AxisLeft.lean
+aa8c5455502a0908b20e2adcc95209ce39f144999ecfe34f6e7d6d24362a7c3f  AxisSigns.lean
+859ca0b96c0fad6734820c1e01e713a71d179567b8c520b508c483ea72ef8379  AxisStep.lean
+1be6d812075c76fb5f63809ebdbdc7f5b0a0a89fa8c6abcbd2552e0eba91d916  AxisView.lean
 81875da6fef0aea219fec7f261c1edaabe788024173976148b424cb6750fc01e  BatchGrid.lean
 33700c488ca92c1cc19666abfb61d8758dd719bee8eb836161c1f2bda14b80c7  BatchProof.lean
 29cbde3ee73b207ccc0381a585519721daeaa170dd40dbbb6d80d6058aa548be  BigLeft.lean
@@ -15,25 +21,34 @@ eff63e9f8556f2174226858c2efef0d13251b2dd35d0611eb7bbfaf4838dcbe0  BoxModel.lean
 357931a09cf63922f5f5d0e785122b24459f089791a9073b621816f18ccf5a4a  ChangeSupport.lean
 1086cf3d35b3f1374e725cf93bfafd575c0e3f17ef49c867624cf682518caa61  ChangeTable.lean
 f8c0ac908ae981b762cc0c0785e4cbc29a9180b4c93f41916e52608263c6b6a9  ChildEvents.lean
+157755a5522d6f01d032f2dbc5a13104c89b554f2db196d7767557b3c0bc45c6  ClosedNesting.lean
 efbc82799f59c7c3f22818fe28607dc1516d0f77c976c34936443ca8c792c05a  Collar.lean
+1fbfd037cb66db9fbda0aad0bd20538d6e763cabd912a59c2eaae1af90dba19c  Column.lean
 90a15b627f7347acfa5023eb9ea91fa382b614dbba2df56f3a3ec78b4a6c9021  ComparisonInput.lean
 775016dd01d4c1d8fd4dfd31cde58443dd7ee52abbd9e623a1dd5e9ff1f2be5d  Conservation.lean
 5cf031db1b1fda2d98d2189ba7f38e2d42f43a76b4b241726b0b403f957207c3  Contact.lean
 f60a3e2dfff4e483cab811a6ceb922f2eaa550bffa2fdd3d46b5e4c2b137b013  Coordinates.lean
+1119030ace3bcd50f61eefbcea6ccdbb01af43e00726164d73feedc0b0d78f33  Crossing.lean
 da1f215f74068b4cc551df232dfafd86e123df42d3593df861d6c49b265153a3  Current.lean
+24fb3129e701bb4e403ecebfd87fd5a425014c9cf8d222737cf599457e05c560  DarkAxis.lean
 038de3ca69775dd21edf3760cf890b2052fa9b3f0c32b6a65edeb9cf27da02ad  DiagonalTests.lean
 6d335051f4fe2219800d50b47b30fff4176fc46af34ef12f92f4bc5da7b692ef  DoorAnchors.lean
 3fcf0e4d8997a63e3b5cfc4cdb09ae0eb7948a27184dad9af49fb642e814227f  DoorLevel.lean
+406ef0bb789755ddd9b40fd8c3f3a49f95020e7e6ff9aa88636ba598be6f77f6  DoorPaths.lean
 832dfe0b87d547ea839c501a9835117a861950760cd6932b1411d77dd864d4de  DoorSeparation.lean
 26aa0beab743c56901282d9ed890190ae14962adec3ca81e50ac363844783c6d  Edit.lean
+5f915e5050142d49f2f2c558f526bd29d6f6213efb0e0e84db65ebb048ef487e  Embedded.lean
 1c0af805313a8f3d999c8cab950cbcf30840fba835786ee930b1a8cb699c30af  EventCertificate.lean
 13afea0d2c702d03d1e701d75d77296462b2818290bc1ab4a8c9d279e6fa50c8  EventWindow.lean
 37eb063edf8e0a23bbf2c4b4d6303a0b3a1d3fdd0a2cc8d17e9572d7ec47ddad  Excursion.lean
 cf9fa7303d7da9e4337c24d0fa427a2f25ee1fe5ac8f42e9b72a6222f450582e  ExitCases.lean
 6de80e4a7c1d3cbc242fe6f0027ec46f31f04f1293eb98a46dcf72f9490ca8d5  Farey.lean
 0afc1ed13a40ba0695483e01dda540847ce700a539ad9498f2a0394051395293  FareyPrefix.lean
+9b2bd0ada7e180d0cbd0f06b850e4f69c7a8b6b0a3443ea4341215ca49fc0226  Filling.lean
 54a97b405c2c24e66f3ec226c259ff48ec41af4cc77d585c1e1ea320be44959f  FirstReturn.lean
 66bf228017f36c0d18e5b3d1c87ce6fb5af8929a173565065bf0591ea137dea0  FloorWord.lean
+1cfdc770cae1bcc764b95268116b91da3c06af504ddd0364283a1fe0e9d7df8c  Flux.lean
+c18a7c284548f24f2bcf9d65097cc156378d2f5a23efd6f2e2c099febda22200  Gradient.lean
 67f12eb62d53122f22cd3d853dfea3e82c4c70105168e27cf5c6e9052e4c2fa3  Grid02.lean
 e109f8308d847f819acc7fb7d4f11a4ba7bf99d9f67309a2d97e4e04dea4197c  Grid03.lean
 2ea18c010df3f51f06ece8b780857fea9e9c6733a8e3a12c9e2f8ae81a15a3d5  Grid04.lean
@@ -52,10 +67,16 @@ be730975b49d82e3e83ca230691b0304a45fe4bfe2d9d3d8bad8dcfd03c9dc73  Grid16.lean
 a3c297c82a1c6e1c510f0b6825afec1e746222a65f34456f7e3b16c695f3aa7b  Grid17.lean
 3f3cef2a19907e591f235593ea1035190fa13c49018043f1334ac1a512b7013c  Grid18.lean
 dde66a40e3aeed14d068c0119981669338d19f3b58eb5def08f893004bfb52a8  Grid19.lean
+b90d1bc14e9e4130e1f1c9fab13e937c22ba1f5d9b42be50f75d902b4a842c93  HighExterior.lean
 a4ae5f7814b7cdf06f3a78813ba47031a7dd1a587689929d95bd10bd3e808c4e  HorizontalData.lean
 4299d369a3599ea6df6e73b209b1f6634cb08f17700e0cf0aca99752b19b52c6  HorizontalWall.lean
+5ac2187f6fe3bc212fd6a3154c100dbea48993a33f77f0b2ddc582402d3c6fdc  Incident.lean
+7f0d2e90560ea8b0664afe3afcf2f26006bb843408c092913c5ccb5e4d5bac01  Integration.lean
 2de9664ce89c31c586f76189a569b4793685aaffe92bedaf6c15cb9dc382c02c  Interior.lean
 4bd4454846f00edaeff059def4d1b5567fe3a6fb6edfc65d09ee116459c2dc1a  InverseBounds.lean
+31742b828daca00a96bfa1bb2303e2abf057ff0b26fa1e99d6f36d6759c02475  Lap.lean
+51bb749c511aa94083956583dfaf2686e03c688e62a40d9e8f0b805ab92dc6c9  LapColumn.lean
+1439b76609c684d015636c69b9cea169fc4550be071e19e3e1acd734456d4378  LapSum.lean
 b033ef5da1b60b0471014323f0d317acdccd27d9f579934b957e32eff9ad58ea  LargeComparison.lean
 cc720446e49edcaa1fc71882db0fae62ceb3f2106bd38235b598859259a13822  LocalEvents.lean
 91d21f3045f2d6a90cdfa3c4132fc46256731ef82fe8405b1f2d88193ead6533  LocalWords.lean
@@ -73,16 +94,27 @@ b3e8d067e34eccd85da9309464881ff2c33a47625c0292e7a8be1ee6c4473043  MLoss.lean
 4f1fc79eeba97d2b7daa273b3ddfbddc16b74cd1bfd95fda41b3aaa35ae9a72d  Nesting.lean
 16f49cfe629450b1769a20bc053349a098af56d9b9a76f99c94d6dac63df17ed  OddReturn.lean
 194cde2f97559ed48f88a1cea5ef4c182f7b6d1a0a85093bd0bd2efe5cf42d50  OrbitClosure.lean
+f34a34734b88200de088ad6fc0dade8207761fe805f11df024eef21098a90764  OrbitField.lean
+f9f97ced99796471dc5a3b0aa92fd947d6c84edf581a07f2bc73fef46bc6e7b7  OrbitLoop.lean
 0abb89755e8e58980f29b084e4e1e44a1ed2f8a21e5ae7e61df64d6894b352f0  Orientation.lean
 52fb8d78016d6b90d7a6815c77904546139c1e2f085f06e8c62affd7d6f8739d  Origin.lean
+4117ea75678e3ee6597a48bc818d008f3558f1c3947cdae0b02b42b45b7d5bff  OuterAccess.lean
+f4b9ebd64f44b781ed1726692e426376853c070ce2bad79837a0747a309f2449  PC4688.lean
+69f1ae92a6c8cbd89521974f2f001f64a5f52ccc6db503089131940c54d76485  Perturb.lean
 3ea4da43bd3ca7fae7a5b79cd5452d2f58b0d00dc81f9d764c6cf333403cde65  PhysicalGraph.lean
 c511a1a7cce826872301dfc7090210f5ea66b7c0ac720cc5a3848654ea3dad0e  PhysicalHeights.lean
 73a91bcd367182541bfa11f976f4e5c1f7824eef7b197a6a1f667737e84ba33d  PhysicalMoves.lean
 c4c21582b280052f9d80a6d0d1d95df020a119d2f6c95c2fbb652fcd43ea618f  PositiveBox.lean
 278f992965782993b51c7a85ab953101447d9adb7d1190007e43f8f107ac93bd  PositiveInclusion.lean
 1ae7a99db23f8b82e2e4d8c1e598eb91dfcb475d568b5188663e1cce937d51b9  Prefixes.lean
+e480ae3898449896d1dd71e1604591031d0f2d7b6b0aba84e7d5c6eb10e88964  Propagation.lean
 06be3c9d97c6394fc7f31c02c5d0cc21f0c1381cf10c68a96a2627199f74b44e  RLoss.lean
+fa08dbd4b389ed759d8139a49096ee3d9c2e70af434988aa861b735ee7df4add  RayClosure.lean
+0dce57d14bf23a1e42d39c521dcd937083e5624f01ba9dbbeb2ae254c50a47e4  RayCount.lean
 dcea8571876bb6e91a03aec03baa4485a754044ca02eb2debd29a7db4621d471  RayCut.lean
+d02fabc907bf7a330c4e5561beaaf9393950054a847ae9f6fd34a3f5d71605fd  RealBase.lean
+3452508a61fb33bcc9b113e4fafc396b7b30c42ed6037e013ea0989431c762ec  RealRay.lean
+bdb85defa6c2359aafa49936040c98d1425979b7bb35fd552cd01e96d0369530  Reconstruction.lean
 4d7bfb18d9e1915f648e77deed7da896fc771293fbb6dba3d8fa22905f35b0d9  RelativeCell.lean
 8fdfd59b86ad870093c0ccc1caa213877252444de1b273eb9bbfddc874ad2414  Representative.lean
 3122b86dae9f0df85b7e1c4a0a69c2354d2b30fd80ff7dcd9f9781b077924bb1  Residues.lean
@@ -91,12 +123,15 @@ d1ba28f754fce8f511b8ae7258a8f49da9ae0c94e4ec942757b75512502db2d6  ReturnSum.lean
 bbb6a63bbb4a8099f62ca4601030756eaf19362e375115998b05b7b90ae07c4d  RightArrows.lean
 2fce2cf2df2d399cb020732c14c4bb7d623a4cb16f702b408b6b069edd3e0abc  SecondStrip.lean
 f88be82115a798c01c17261285e4b7acf6ee3fb51f39e6ac9e8fbf572a8edf02  SectorValues.lean
+c3a63e7970d6172f45601a407e665bfa571b636e381afd75bbfb1a39b61fc085  Segment.lean
 3f93af69393b7730404e02e3345b775365a25818e5624f05582da5db870992da  ShortStep.lean
 adba62cb66ff8f36177b2d0f799dc825afde24624e894888cc86fa4435d1fce8  SmallComparison.lean
 9b9f8219cf740a517a3af46321fe6e2eb3a61ca3c1b1649471044f235c8bf7dc  SmallGrid.lean
 4e600074e0e7af12aadd29bf946238f7cb3d08b21e40bd945edaedc6bda36a3e  SmallPaths.lean
+2578704f0b4b90dc9c27b37385598a81d3ebfc4aa61a051ea8a3bd2eeb89feef  StrictTriangle.lean
 d3fac52698cf59a3971f4ce492e4b952ad7a68d38f4211e5ef837f465e540f51  StripCoordinates.lean
 61e161e413a7d358958ec19e29194de24d2b5617400024c84f604a372c118c49  StripMoves.lean
+bf6ca339e449642c6ce045980491d08b0f11c64ee9ecb4008023d4c8eba9ef91  Subfield.lean
 7d9712a306f22fcc6f6c7d43718f627366d8962c345627099bedb351146e4191  TailReduction.lean
 ade8d929c6591c058cf669944713e3be2728bb49a468ddf5444c744557637a86  TailWord.lean
 b28b331349b3a4ce61f1273348abf5921387b05c3c373bdf9003decc0e5a8d12  Tangency.lean
@@ -108,19 +143,22 @@ db01d20c1c09396e3ebbc4c28f6d186f52c3295ae1f0a34a0e4bb8c7f8b85f49  TopHit.lean
 800074f743cf72ff6060c078cf3e6f31d45a90a27fe01e7cd8cf370460e808a0  TopNew.lean
 c038c7e2118fa30b96cf44b832099076bf511c32bdee9dc92e60b06d36b2311b  TopOld.lean
 14ba38fab150cd9b6eadcd21464305b60464b13012ff2cdf58009652012882bc  TopTransfer.lean
+0b878f959e634c5601d97a6305ee2254a9fcc041cb2b27cd2b41d74e921fcc91  TriangleRegion.lean
 7d7d15ea6653c145b2757694f35f169c336eff890a30838f27cf67c13971a86a  VerticalData.lean
 aaa7e630814f412e1852ce0978c04d4e107405c01fde18bea675d33e9a32ed46  VerticalHeight.lean
 107b7531d334c017898b548862a95ae69a7ad75d60bb51254ad159e093821209  VerticalMirror.lean
 d322b3ed88f6884bc9868db54894524ba52925046517a9ea8693e34d22ac4ca8  WallFacts.lean
 4d6747a01ae1f4f3f30ed4c94065fae585a12b98c9ff4c905993f679145412ea  WallIdentities.lean
 518cdc0b3571c3d597065b68cc1dc239792d1eec30350e22c4034cfb7f3557c9  WallLemma.lean
+e8390c6a6351fc9c11a141ca690b4bdc982b1b06d4b04febe164bc6449204c9b  Weights.lean
+5c91b5a785d61972b958cae5eb681a619abeb4354a6ff1dfcc4572f4f28a0e83  Winding.lean
 8399ba620f5b581f401bbf71d568ef45cf82a520827fecf453c20139fc421b29  compare.py
 f33f799a160a9fc6e90305e59bb298992f468f45b0eb7c05ae0e4e64787b8ad0  generate_grids.py
 250f09ddf485f347d1a767a41632c30e8bbcb013966dc70d8b902e0df4d9a812  model.py
 88eb36e85dbb4aa11f242782b87971a041b8e5af28816da361801b0cd04d4bc8  reflections.py
 cbf21b68405ddd73bb73a93bab0f7bdf0b9f2072b67f5f16800ed159a9d5d5be  small.py
 7600ef15190cec61cdba1c18fbf2a5b8ed4f49d511f426e4185305949ea6e512  wall.py
-c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
+685ea7ae314c2a5e6cd0e441a465a1e0627b9f25807105fbc91400174fa44703  Proof.md
 'Kite.frame_coherent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.anchor_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.normal_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -133,6 +171,28 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.straight_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.bent_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.arm_chain' does not depend on any axioms
+'Kite.extent_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.extent_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_base' depends on axioms: [propext, Quot.sound]
+'Kite.offset_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.bridge_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.bridge_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.bridge_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_z0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_z1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.anti_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.on_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.covered_child' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.covers_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.batch_valid' depends on axioms: [propext, Quot.sound]
@@ -168,12 +228,20 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.box_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.box_words' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.child_offsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.open_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.in_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.strict_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.root_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.root_box' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.confinement' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.confined_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.dominance_at' depends on axioms: [propext, Quot.sound]
+'Kite.col_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_diags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.col_zero' depends on axioms: [propext, Quot.sound]
+'Kite.view_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.adjusted_window' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.corrected_base' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.comparison_input' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -187,12 +255,18 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.decode_encode' depends on axioms: [propext, Quot.sound]
 'Kite.two_strips' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.decode_j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flip_use' does not depend on any axioms
+'Kite.diagonal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.matching_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.parityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.nextBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.advance' depends on axioms: [propext, Quot.sound]
 'Kite.skipped' depends on axioms: [propext, Quot.sound]
 'Kite.telescope' depends on axioms: [propext, Quot.sound]
+'Kite.dark_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.bright_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.c_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.unit_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.raw_first' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -206,12 +280,19 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.door_level' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.door_baselines' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.minus_p' depends on axioms: [propext, Quot.sound]
+'Kite.bright_on_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.bright_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_low_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.axis_high_end' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.low_value' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.door_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.door_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.edit_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.edited_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.edited_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.seg_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.embedded_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.last_back_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.relative_level' depends on axioms: [propext, Quot.sound]
 'Kite.relative_event_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -238,6 +319,13 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.interval_const' depends on axioms: [propext, Quot.sound]
 'Kite.prefix_table' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.fixed_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.pos_filled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.cut_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.fill_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.fill_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.fill_monotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.iter_add' does not depend on any axioms
 'Kite.iter_succ' does not depend on any axioms
 'Kite.physical_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -251,6 +339,19 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.last_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.floor_shift' depends on axioms: [propext, Quot.sound]
 'Kite.eps_shift' depends on axioms: [propext, Quot.sound]
+'Kite.unit_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.unit_no' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.unit_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.unit_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.nine_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.grad_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.grad_balance' depends on axioms: [propext, Quot.sound]
+'Kite.grad_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.view_coherent' depends on axioms: [propext, Quot.sound]
+'Kite.grad_east' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.grid_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cases_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.grid_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -440,6 +541,9 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.grid_19_17' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.grid_19_18' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cases_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.floor_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.far_east' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.high_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.left_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.left_data' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.left_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -450,6 +554,14 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.near_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.horizontal_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.horizontal_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.touch_symm' does not depend on any axioms
+'Kite.incident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.touch_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.grounded_integrate' depends on axioms: [propext, Quot.sound]
+'Kite.integral_integrate' depends on axioms: [propext, Quot.sound]
+'Kite.west_of_east' depends on axioms: [propext, Quot.sound]
+'Kite.north_step' depends on axioms: [propext, Quot.sound]
+'Kite.north_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.no_multiple' depends on axioms: [propext, Quot.sound]
 'Kite.noninteger' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.interior_eps' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -463,6 +575,22 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.anchor_width' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.offset_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.back_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_step_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_unique' depends on axioms: [propext, Quot.sound]
+'Kite.used_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.no_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_grounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_column_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.delta_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.lap_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.net_three' depends on axioms: [propext, Quot.sound]
+'Kite.net_sub' depends on axioms: [propext, Quot.sound]
+'Kite.used_short' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.box_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.large_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.full_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -526,12 +654,40 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.orbit_closes_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.orbit_no_retrace' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.orbit_simple_of_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.travels_link' does not depend on any axioms
+'Kite.travels_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.incoming_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.loop_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.travel_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.base_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.path_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.neighbor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.closes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.oriented_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.support_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.origin_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.strip_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.origin_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.origin_arrows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.outside_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.all_dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.baseline_dark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.floor_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.floor_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.unique_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.fundamental_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.pc4688' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.Soon.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.Soon.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.perturb_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.move_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.avoid_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.generic_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.rem_eq' depends on axioms: [propext, Quot.sound]
 'Kite.row_line' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.test_point' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -562,11 +718,31 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.periodic' depends on axioms: [propext, Quot.sound]
 'Kite.floor_reflect' depends on axioms: [propext, Quot.sound]
 'Kite.reflection' depends on axioms: [propext, Quot.sound]
+'Kite.flux_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.balance_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.trace_skew' depends on axioms: [propext, Quot.sound]
+'Kite.link_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.link_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.orbit_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.held_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.r_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.generic_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.shift_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.shift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.same_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.net_adjust' depends on axioms: [propext, Quot.sound]
+'Kite.ray_adjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.ray_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.ray_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.pulse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.ray_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.ray_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.physical_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.height_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.offsets_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cell_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.coordinates_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -605,6 +781,10 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.diagonal_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.all_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.cutoff_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.on_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.from_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.same_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.seg_start' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.carry_range' depends on axioms: [propext, Quot.sound]
 'Kite.short_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.decode_move' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -616,6 +796,9 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.representative_check' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.small_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.small_path_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.numerator_lt' depends on axioms: [propext, Quot.sound]
+'Kite.witness_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.strict_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.encode_entry' depends on axioms: [propext, Quot.sound]
 'Kite.decode_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.entry_nonneg' depends on axioms: [propext, Quot.sound]
@@ -624,6 +807,16 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.move_exists' depends on axioms: [propext, Quot.sound]
 'Kite.slot_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.strip_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.part.trans' depends on axioms: [propext, Quot.sound]
+'Kite.part.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.part.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.coherent_of_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.mark_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.mark_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.flux_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.path_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.edge_lit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.pos_part' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.stable_potential' depends on axioms: [propext, Quot.sound]
 'Kite.stable_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.tail_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -657,6 +850,12 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.Face.old_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.Face.old_range' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.Face.new_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.walk_int' depends on axioms: [propext, Quot.sound]
+'Kite.across_all' depends on axioms: [propext, Quot.sound]
+'Kite.gradient_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.triangle_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.up_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.up_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.up_two' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -689,6 +888,16 @@ c4a26ea5b2d0e951c5283372fbbef6a54abec88d550d13a5d227884d98acf2ee  Proof.md
 'Kite.box_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.horizontal_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.vertical_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.pair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.weights_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.low_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.diag_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.winding_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.fill_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
 1 0 right -1 unsat
 1 0 right -2 unsat
 1 0 right -3 unsat
