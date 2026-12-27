@@ -10,3 +10,12 @@
 - 05:50–05:52. Ran the commands in the README and direct Lean compilation in a fresh directory. Both wall and comparison scripts reported unsatisfiable in every branch. See local_checks.txt for hashes and axiom reports. The independent reflection checks matched. The official issue search again returned no matching issue. This does not rule out simultaneous or unindexed work.
 
 The transcript excerpts preserve technical experiments, failed attempts, corrections and checks. Development filenames and superseded code may differ from the final sources. Source documents, user messages, machine-specific details and unrelated work are excluded. The repository is self-contained apart from published references, the toolchain and Z3.
+
+## 27 December 2026, 16:54–17:01 UTC
+
+- Rechecked both copies of the problem and the expert-review instructions in the pinned package 9109ff33bb. The official dashboard still listed PC-4688 as free. The search for both problem numbers returned no matching issue. No public post was made.
+- Constructed the integer floor word and right adjoint, then the prefix on all integers. Corrected a reserved identifier and changed the negative-index recurrence proof. Derived complement, period and reflection identities. The latter explicitly uses a witness for the modular inverse relation.
+- Proved the residue and quotient inequalities for the initial integer of each block. Summed the actual integer tests up to the first excluded block of the left sector. This is a result about the integer model in Sections 2 and 3. Linking the model to physical trajectories, the other three sectors, all comparison checks and planar inclusion is still outstanding.
+- Recompiled seven Lean modules with Lean 4.35.0 in a fresh directory, audited 48 declarations, and ran python3 verify.py --direct. Reran 42 Z3 queries, 103096 small-case squares and the independent 166124-sector reflection regression. All checks passed.
+
+After normalizing final newlines the full seven-module replay and both audits passed again at 17:02:42 UTC.

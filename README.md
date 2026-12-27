@@ -24,7 +24,7 @@ python3 submission/small.py
 
 Expect 40 and 2 unsatisfiable integer problems and the finite tally in Section 5. The optional independent regression in submission/reflections.py is also included in verify.py. It starts from tangencies, without using the master partition to generate arrows. No input data files are needed.
 
-[Current.lean](submission/Current.lean) and [Nesting.lean](submission/Nesting.lean) use Lean Std. They check 16 supporting statements. The manuscript gives the reduction to integer arithmetic and the proof linking all parts. Z3 and the geometric arguments are outside Lean. Physics Commons classifies this problem as V6 without a supplied checker.
+[Current.lean](submission/Current.lean) and [Nesting.lean](submission/Nesting.lean) use Lean Std. Together with [FloorWord](submission/FloorWord.lean), [Prefixes](submission/Prefixes.lean), [ReturnSum](submission/ReturnSum.lean), [Residues](submission/Residues.lean) and [BlockCurrent](submission/BlockCurrent.lean) they prove 48 supporting statements. The main new result is the exact four-prefix formula for the signed partition tests on the left side of a square. No full formalization of polygon nesting is claimed. The manuscript gives the reduction to integer arithmetic and the proof linking all parts. Z3 and the geometric arguments are outside Lean. Physics Commons classifies this problem as V6 without a supplied checker.
 
 [Work log](log.md) · [Selected redacted technical calls and outputs](trace/tools.jsonl)
 

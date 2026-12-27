@@ -1,20 +1,36 @@
 Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
 Python 3.10.12
 5.5.0
+872a3915567ee1b20ecb5ce38aee76a66044eff8fc31bb61fb665541eb979fad  BlockCurrent.lean
 da1f215f74068b4cc551df232dfafd86e123df42d3593df861d6c49b265153a3  Current.lean
+66bf228017f36c0d18e5b3d1c87ce6fb5af8929a173565065bf0591ea137dea0  FloorWord.lean
 4f1fc79eeba97d2b7daa273b3ddfbddc16b74cd1bfd95fda41b3aaa35ae9a72d  Nesting.lean
+1ae7a99db23f8b82e2e4d8c1e598eb91dfcb475d568b5188663e1cce937d51b9  Prefixes.lean
+3122b86dae9f0df85b7e1c4a0a69c2354d2b30fd80ff7dcd9f9781b077924bb1  Residues.lean
+d1ba28f754fce8f511b8ae7258a8f49da9ae0c94e4ec942757b75512502db2d6  ReturnSum.lean
 8399ba620f5b581f401bbf71d568ef45cf82a520827fecf453c20139fc421b29  compare.py
 250f09ddf485f347d1a767a41632c30e8bbcb013966dc70d8b902e0df4d9a812  model.py
 88eb36e85dbb4aa11f242782b87971a041b8e5af28816da361801b0cd04d4bc8  reflections.py
 cbf21b68405ddd73bb73a93bab0f7bdf0b9f2072b67f5f16800ed159a9d5d5be  small.py
 7600ef15190cec61cdba1c18fbf2a5b8ed4f49d511f426e4185305949ea6e512  wall.py
-9294b43c88cb74ed00edcccb459c232cf75627a8ae6c002297c1b8233f9a1ad6  Proof.md
+893eecf9185330dbe99ce28950876ceaaeb83f46d106ac8644d6219c4307f1ee  Proof.md
+'Kite.right_nonfirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.right_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.running_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.left_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.parityTest' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.nextBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.advance' depends on axioms: [propext, Quot.sound]
 'Kite.skipped' depends on axioms: [propext, Quot.sound]
 'Kite.telescope' depends on axioms: [propext, Quot.sound]
+'Kite.quotient_pair' depends on axioms: [propext, Quot.sound]
+'Kite.floor_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.back_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.last_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.floor_shift' depends on axioms: [propext, Quot.sound]
+'Kite.eps_shift' depends on axioms: [propext, Quot.sound]
 'Kite.localStep' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.exitRanges' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Kite.mirrorSum' depends on axioms: [propext, Quot.sound]
@@ -25,6 +41,27 @@ cbf21b68405ddd73bb73a93bab0f7bdf0b9f2072b67f5f16800ed159a9d5d5be  small.py
 'Kite.door' depends on axioms: [propext, Quot.sound]
 'Kite.doorAlt' depends on axioms: [propext, Quot.sound]
 'Kite.transfer' depends on axioms: [propext, Quot.sound]
+'Kite.prefix_zero' does not depend on any axioms
+'Kite.prefix_law' depends on axioms: [propext, Quot.sound]
+'Kite.constant_step' depends on axioms: [propext]
+'Kite.complementary' depends on axioms: [propext, Quot.sound]
+'Kite.periodic' depends on axioms: [propext, Quot.sound]
+'Kite.floor_reflect' depends on axioms: [propext, Quot.sound]
+'Kite.reflection' depends on axioms: [propext, Quot.sound]
+'Kite.rem_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.initial_y' depends on axioms: [propext, Quot.sound]
+'Kite.initial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.x_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.x_congruent' depends on axioms: [propext, Quot.sound]
+'Kite.f_formula' depends on axioms: [propext, Quot.sound]
+'Kite.y_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.x_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.block_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.total_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.split_floor' depends on axioms: [propext, Quot.sound]
+'Kite.square_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.square_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kite.square_total' depends on axioms: [propext, Classical.choice, Quot.sound]
 1 0 right -1 unsat
 1 0 right -2 unsat
 1 0 right -3 unsat

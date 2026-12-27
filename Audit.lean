@@ -1,10 +1,21 @@
-import Nesting
+import BlockCurrent
+#print axioms Kite.right_nonfirst
+#print axioms Kite.right_first
+#print axioms Kite.running_eq
+#print axioms Kite.left_formula
 #print axioms Kite.classify
 #print axioms Kite.parityTest
 #print axioms Kite.nextBlock
 #print axioms Kite.advance
 #print axioms Kite.skipped
 #print axioms Kite.telescope
+#print axioms Kite.quotient_pair
+#print axioms Kite.floor_rise
+#print axioms Kite.adjoint
+#print axioms Kite.back_last
+#print axioms Kite.last_unique
+#print axioms Kite.floor_shift
+#print axioms Kite.eps_shift
 #print axioms Kite.localStep
 #print axioms Kite.exitRanges
 #print axioms Kite.mirrorSum
@@ -15,3 +26,24 @@ import Nesting
 #print axioms Kite.door
 #print axioms Kite.doorAlt
 #print axioms Kite.transfer
+#print axioms Kite.prefix_zero
+#print axioms Kite.prefix_law
+#print axioms Kite.constant_step
+#print axioms Kite.complementary
+#print axioms Kite.periodic
+#print axioms Kite.floor_reflect
+#print axioms Kite.reflection
+#print axioms Kite.rem_range
+#print axioms Kite.initial_y
+#print axioms Kite.initial_iff
+#print axioms Kite.x_range
+#print axioms Kite.x_congruent
+#print axioms Kite.f_formula
+#print axioms Kite.y_jump
+#print axioms Kite.x_jump
+#print axioms Kite.block_change
+#print axioms Kite.total_change
+#print axioms Kite.split_floor
+#print axioms Kite.square_cut
+#print axioms Kite.square_nonneg
+#print axioms Kite.square_total
